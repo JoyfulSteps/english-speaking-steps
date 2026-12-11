@@ -1,4 +1,4 @@
-const APP = "speaking-steps-app-f6ae442b89", AUDIO = "speaking-steps-audio-v1";
+const APP = "speaking-steps-app-050d0f91c8", AUDIO = "speaking-steps-audio-v1";
 const FILES = ["./", "./index.html", "./ref.json", "./cards.json", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(APP).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith("speaking-steps-app-") && k !== APP).map(k => caches.delete(k)))).then(() => self.clients.claim())));
