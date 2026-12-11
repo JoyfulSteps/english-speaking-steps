@@ -1,0 +1,986 @@
+{
+"a-c6c26cca15.mp3": {
+"voice": "alice",
+"text": "Do you work or are you a student?",
+"chars": 33,
+"credits": 26
+},
+"a-a469e7fd4e.mp3": {
+"voice": "alice",
+"text": "What do you like about your job?",
+"chars": 32,
+"credits": 26
+},
+"a-4eed0ecd0b.mp3": {
+"voice": "alice",
+"text": "Is there anything you don't like about it?",
+"chars": 42,
+"credits": 34
+},
+"a-432f5aaf4d.mp3": {
+"voice": "alice",
+"text": "Do you prefer working alone or in a team?",
+"chars": 41,
+"credits": 33
+},
+"a-59ecadce25.mp3": {
+"voice": "alice",
+"text": "What job would you like to do in the future?",
+"chars": 44,
+"credits": 35
+},
+"a-fde81a8854.mp3": {
+"voice": "alice",
+"text": "Where is your hometown?",
+"chars": 23,
+"credits": 18
+},
+"a-b0d2a2b6ad.mp3": {
+"voice": "alice",
+"text": "What do you like most about it?",
+"chars": 31,
+"credits": 25
+},
+"a-f13d4f52c9.mp3": {
+"voice": "alice",
+"text": "Has your hometown changed much?",
+"chars": 31,
+"credits": 25
+},
+"a-e4cc0b518d.mp3": {
+"voice": "alice",
+"text": "Is it a good place for young people to live?",
+"chars": 44,
+"credits": 35
+},
+"a-48c379903b.mp3": {
+"voice": "alice",
+"text": "Would you like to live there in the future?",
+"chars": 43,
+"credits": 34
+},
+"a-7a3e09d21d.mp3": {
+"voice": "alice",
+"text": "Do you live in a house or an apartment?",
+"chars": 39,
+"credits": 31
+},
+"a-ead8ac8f05.mp3": {
+"voice": "alice",
+"text": "Which part of your home do you like best?",
+"chars": 41,
+"credits": 33
+},
+"a-69bc3f2d6a.mp3": {
+"voice": "alice",
+"text": "What can you see from your window?",
+"chars": 34,
+"credits": 27
+},
+"a-18285e7577.mp3": {
+"voice": "alice",
+"text": "Do you get on well with your neighbours?",
+"chars": 40,
+"credits": 32
+},
+"a-91d82ac3cc.mp3": {
+"voice": "alice",
+"text": "What kind of home would you like in the future?",
+"chars": 47,
+"credits": 38
+},
+"a-ec8d81b346.mp3": {
+"voice": "alice",
+"text": "What do you usually do in the morning?",
+"chars": 38,
+"credits": 30
+},
+"a-2e32d7da6e.mp3": {
+"voice": "alice",
+"text": "Are you a morning person?",
+"chars": 25,
+"credits": 20
+},
+"a-ddce8fb24b.mp3": {
+"voice": "alice",
+"text": "What do you usually do after work?",
+"chars": 34,
+"credits": 27
+},
+"a-da2cc109d9.mp3": {
+"voice": "alice",
+"text": "Do you usually plan your day?",
+"chars": 29,
+"credits": 23
+},
+"a-fb7ed5a76e.mp3": {
+"voice": "alice",
+"text": "What would you like to change in your daily routine?",
+"chars": 52,
+"credits": 42
+},
+"a-67e0a44ed2.mp3": {
+"voice": "alice",
+"text": "What do you do in your free time?",
+"chars": 33,
+"credits": 26
+},
+"a-5a4ad1ebe2.mp3": {
+"voice": "alice",
+"text": "How often do you meet your friends?",
+"chars": 35,
+"credits": 28
+},
+"a-a9eab342cc.mp3": {
+"voice": "alice",
+"text": "Did you have any hobbies as a child?",
+"chars": 36,
+"credits": 29
+},
+"a-ee28c0288c.mp3": {
+"voice": "alice",
+"text": "Do you prefer staying in or going out?",
+"chars": 38,
+"credits": 30
+},
+"a-4f57417aba.mp3": {
+"voice": "alice",
+"text": "Is there a new hobby you'd like to try?",
+"chars": 39,
+"credits": 31
+},
+"a-ed51f658d9.mp3": {
+"voice": "alice",
+"text": "What's your favourite food?",
+"chars": 27,
+"credits": 22
+},
+"a-b881ae70c5.mp3": {
+"voice": "alice",
+"text": "Do you like cooking?",
+"chars": 20,
+"credits": 16
+},
+"a-2fa9a657c3.mp3": {
+"voice": "alice",
+"text": "Do you prefer eating at home or eating out?",
+"chars": 43,
+"credits": 34
+},
+"a-4d78569ab1.mp3": {
+"voice": "alice",
+"text": "Is there any food you don't like?",
+"chars": 33,
+"credits": 26
+},
+"a-d871887a4c.mp3": {
+"voice": "alice",
+"text": "What did you like to eat when you were a child?",
+"chars": 47,
+"credits": 38
+},
+"a-201f6a8906.mp3": {
+"voice": "alice",
+"text": "What kind of music do you like?",
+"chars": 31,
+"credits": 25
+},
+"a-2287c13773.mp3": {
+"voice": "alice",
+"text": "Do you often watch films?",
+"chars": 25,
+"credits": 20
+},
+"a-9e8cc806a0.mp3": {
+"voice": "alice",
+"text": "Do you prefer watching films at home or at the cinema?",
+"chars": 54,
+"credits": 43
+},
+"a-fd5d4745bf.mp3": {
+"voice": "alice",
+"text": "Have you ever learned to play an instrument?",
+"chars": 44,
+"credits": 35
+},
+"a-a52a5765e0.mp3": {
+"voice": "alice",
+"text": "Has your taste in music changed?",
+"chars": 32,
+"credits": 26
+},
+"a-607967be5e.mp3": {
+"voice": "alice",
+"text": "How do you get to work?",
+"chars": 23,
+"credits": 18
+},
+"a-6516653462.mp3": {
+"voice": "alice",
+"text": "Is public transport good where you live?",
+"chars": 40,
+"credits": 32
+},
+"a-f6de70bd59.mp3": {
+"voice": "alice",
+"text": "Do you like travelling?",
+"chars": 23,
+"credits": 18
+},
+"a-cc76dd5531.mp3": {
+"voice": "alice",
+"text": "Where did you go on your last trip?",
+"chars": 35,
+"credits": 28
+},
+"a-1667dfcba7.mp3": {
+"voice": "alice",
+"text": "Which country would you like to visit?",
+"chars": 38,
+"credits": 30
+},
+"a-618e98cca5.mp3": {
+"voice": "alice",
+"text": "What's the weather like where you live?",
+"chars": 39,
+"credits": 31
+},
+"a-c7b7d61a64.mp3": {
+"voice": "alice",
+"text": "What's your favourite season?",
+"chars": 29,
+"credits": 23
+},
+"a-5461ceb86e.mp3": {
+"voice": "alice",
+"text": "Does the weather affect your mood?",
+"chars": 34,
+"credits": 27
+},
+"a-e162b27e95.mp3": {
+"voice": "alice",
+"text": "Do you like hot weather?",
+"chars": 24,
+"credits": 19
+},
+"a-dc5acb1f4f.mp3": {
+"voice": "alice",
+"text": "What do you do on rainy days?",
+"chars": 29,
+"credits": 23
+},
+"a-58539d6c36.mp3": {
+"voice": "alice",
+"text": "How often do you use your phone?",
+"chars": 32,
+"credits": 26
+},
+"a-380cf215e8.mp3": {
+"voice": "alice",
+"text": "What apps do you use most?",
+"chars": 26,
+"credits": 21
+},
+"a-6c74b9f421.mp3": {
+"voice": "alice",
+"text": "Do you spend too much time on your phone?",
+"chars": 41,
+"credits": 33
+},
+"a-10b6a1ad63.mp3": {
+"voice": "alice",
+"text": "When did you first use a computer?",
+"chars": 34,
+"credits": 27
+},
+"a-a3612acd3e.mp3": {
+"voice": "alice",
+"text": "Do you use AI in your daily life?",
+"chars": 33,
+"credits": 26
+},
+"a-d97a309068.mp3": {
+"voice": "alice",
+"text": "Do you have a big family?",
+"chars": 25,
+"credits": 20
+},
+"a-b6dbc6a577.mp3": {
+"voice": "alice",
+"text": "Who are you closest to in your family?",
+"chars": 38,
+"credits": 30
+},
+"a-1a421e560f.mp3": {
+"voice": "alice",
+"text": "What do you like doing with your family?",
+"chars": 40,
+"credits": 32
+},
+"a-85a2032de1.mp3": {
+"voice": "alice",
+"text": "How did you meet your best friend?",
+"chars": 34,
+"credits": 27
+},
+"a-b14e3e73ee.mp3": {
+"voice": "alice",
+"text": "Do you prefer one close friend or many friends?",
+"chars": 47,
+"credits": 38
+},
+"a-8d11f532ea.mp3": {
+"voice": "alice",
+"text": "Why are you learning English?",
+"chars": 29,
+"credits": 23
+},
+"a-f1af3468e5.mp3": {
+"voice": "alice",
+"text": "What's the hardest part of learning English?",
+"chars": 44,
+"credits": 35
+},
+"a-df69983ae8.mp3": {
+"voice": "alice",
+"text": "Do you like reading?",
+"chars": 20,
+"credits": 16
+},
+"a-2c735ed6c4.mp3": {
+"voice": "alice",
+"text": "Do you prefer paper books or e-books?",
+"chars": 37,
+"credits": 30
+},
+"a-8a5800fd3a.mp3": {
+"voice": "alice",
+"text": "What would you like to learn next?",
+"chars": 34,
+"credits": 27
+},
+"a-3dbbf0c293.mp3": {
+"voice": "alice",
+"text": "Do you think AI will replace human workers?",
+"chars": 43,
+"credits": 34
+},
+"a-4709d87dac.mp3": {
+"voice": "alice",
+"text": "Is it better to work for a big company or a small one?",
+"chars": 54,
+"credits": 43
+},
+"a-9db2bbf873.mp3": {
+"voice": "alice",
+"text": "Why do some people work such long hours?",
+"chars": 40,
+"credits": 32
+},
+"a-ff7091e4e2.mp3": {
+"voice": "alice",
+"text": "Should people work from home more often?",
+"chars": 40,
+"credits": 32
+},
+"a-c486fcca02.mp3": {
+"voice": "alice",
+"text": "What makes a job satisfying?",
+"chars": 28,
+"credits": 22
+},
+"a-cc3a2dd5c0.mp3": {
+"voice": "alice",
+"text": "Should university education be free?",
+"chars": 36,
+"credits": 29
+},
+"a-a6b34d61e6.mp3": {
+"voice": "alice",
+"text": "Is online learning as good as classroom learning?",
+"chars": 49,
+"credits": 39
+},
+"a-3353b0644e.mp3": {
+"voice": "alice",
+"text": "What makes a good teacher?",
+"chars": 26,
+"credits": 21
+},
+"a-6792dbac80.mp3": {
+"voice": "alice",
+"text": "Should children learn practical skills at school?",
+"chars": 49,
+"credits": 39
+},
+"a-f7c02fdb3b.mp3": {
+"voice": "alice",
+"text": "How will education change in the future?",
+"chars": 40,
+"credits": 32
+},
+"a-238e1d5326.mp3": {
+"voice": "alice",
+"text": "Why do so many people move to big cities?",
+"chars": 41,
+"credits": 33
+},
+"a-8585d39802.mp3": {
+"voice": "alice",
+"text": "What are the biggest problems in big cities?",
+"chars": 44,
+"credits": 35
+},
+"a-ab09c4b54f.mp3": {
+"voice": "alice",
+"text": "How can we reduce traffic?",
+"chars": 26,
+"credits": 21
+},
+"a-dc886133bd.mp3": {
+"voice": "alice",
+"text": "Is life in the countryside better than in the city?",
+"chars": 51,
+"credits": 41
+},
+"a-a699bb7ba4.mp3": {
+"voice": "alice",
+"text": "What will cities look like in fifty years?",
+"chars": 42,
+"credits": 34
+},
+"a-db222b7408.mp3": {
+"voice": "alice",
+"text": "Are families closer now than in the past?",
+"chars": 41,
+"credits": 33
+},
+"a-bbce6eb355.mp3": {
+"voice": "alice",
+"text": "Should children help with housework?",
+"chars": 36,
+"credits": 29
+},
+"a-1bf5db7487.mp3": {
+"voice": "alice",
+"text": "Who should look after old people, families or the government?",
+"chars": 61,
+"credits": 49
+},
+"a-d37240c45c.mp3": {
+"voice": "alice",
+"text": "Is it easy to make friends as an adult?",
+"chars": 39,
+"credits": 31
+},
+"a-25fd3d13df.mp3": {
+"voice": "alice",
+"text": "Do young people respect older people less today?",
+"chars": 48,
+"credits": 38
+},
+"a-3faeb204a7.mp3": {
+"voice": "alice",
+"text": "Why don't people do enough exercise?",
+"chars": 36,
+"credits": 29
+},
+"a-84929bd41d.mp3": {
+"voice": "alice",
+"text": "Is mental health as important as physical health?",
+"chars": 49,
+"credits": 39
+},
+"a-4d0e6a6ac5.mp3": {
+"voice": "alice",
+"text": "Should the government tax unhealthy food?",
+"chars": 41,
+"credits": 33
+},
+"a-e901861cdc.mp3": {
+"voice": "alice",
+"text": "Are people healthier now than in the past?",
+"chars": 42,
+"credits": 34
+},
+"a-3275841880.mp3": {
+"voice": "alice",
+"text": "How can parents teach children to eat well?",
+"chars": 43,
+"credits": 34
+},
+"a-39bc1d4244.mp3": {
+"voice": "alice",
+"text": "Why do people like to travel?",
+"chars": 29,
+"credits": 23
+},
+"a-0ed4637a6b.mp3": {
+"voice": "alice",
+"text": "Does tourism help local people?",
+"chars": 31,
+"credits": 25
+},
+"a-24b93edbae.mp3": {
+"voice": "alice",
+"text": "Is it better to travel alone or in a group?",
+"chars": 43,
+"credits": 34
+},
+"a-076b93cd99.mp3": {
+"voice": "alice",
+"text": "Will people travel more in the future?",
+"chars": 38,
+"credits": 30
+},
+"a-126988da86.mp3": {
+"voice": "alice",
+"text": "Should tourists learn the local language?",
+"chars": 41,
+"credits": 33
+},
+"a-3f73467906.mp3": {
+"voice": "alice",
+"text": "Is social media good or bad for young people?",
+"chars": 45,
+"credits": 36
+},
+"a-3dc49546e2.mp3": {
+"voice": "alice",
+"text": "Can we trust news on the Internet?",
+"chars": 34,
+"credits": 27
+},
+"a-c507609267.mp3": {
+"voice": "alice",
+"text": "Do people read less than they used to?",
+"chars": 38,
+"credits": 30
+},
+"a-4be301555a.mp3": {
+"voice": "alice",
+"text": "Does advertising influence people?",
+"chars": 34,
+"credits": 27
+},
+"a-34c0ec1dd6.mp3": {
+"voice": "alice",
+"text": "Will printed newspapers disappear?",
+"chars": 34,
+"credits": 27
+},
+"a-c16be8c388.mp3": {
+"voice": "alice",
+"text": "Can one person really help the environment?",
+"chars": 43,
+"credits": 34
+},
+"a-4e2ca6c98c.mp3": {
+"voice": "alice",
+"text": "Whose job is it to protect the environment?",
+"chars": 43,
+"credits": 34
+},
+"a-f31bb05952.mp3": {
+"voice": "alice",
+"text": "Why don't people recycle more?",
+"chars": 30,
+"credits": 24
+},
+"a-def50ec164.mp3": {
+"voice": "alice",
+"text": "Are electric vehicles a good solution?",
+"chars": 38,
+"credits": 30
+},
+"a-3feaa314ca.mp3": {
+"voice": "alice",
+"text": "How will climate change affect our lives?",
+"chars": 41,
+"credits": 33
+},
+"c-00256815bd.mp3": {
+"voice": "chris",
+"text": "I work as a backend developer for a small company. I write code in Java, and most days I fix problems and talk with my team.",
+"chars": 124,
+"credits": 99
+},
+"c-445a4284f7.mp3": {
+"voice": "chris",
+"text": "What I like most is solving problems. When a hard bug is finally gone, I feel really good. It's like finishing a puzzle.",
+"chars": 120,
+"credits": 96
+},
+"c-5f5b1c9c00.mp3": {
+"voice": "chris",
+"text": "Yes, the deadlines. Sometimes we have to finish too many things in one week, so I get tired and sleep less.",
+"chars": 107,
+"credits": 86
+},
+"c-5baa4c4da9.mp3": {
+"voice": "chris",
+"text": "It depends on the task. I write code better alone because it's quiet, but I need my team when I'm stuck.",
+"chars": 104,
+"credits": 83
+},
+"c-8839c4f9d7.mp3": {
+"voice": "chris",
+"text": "I'd like to work for an international company. That's one reason why I'm studying English so hard.",
+"chars": 98,
+"credits": 78
+},
+"c-e7f06313c3.mp3": {
+"voice": "chris",
+"text": "I'm from Ba Vi, a quiet area outside Hanoi. It's flat, and there are rice fields everywhere.",
+"chars": 92,
+"credits": 74
+},
+"c-7fa9f690d1.mp3": {
+"voice": "chris",
+"text": "I like the fresh air and the slow life. Nobody is in a hurry there, so I always sleep better when I go back.",
+"chars": 108,
+"credits": 86
+},
+"c-f29e13a610.mp3": {
+"voice": "chris",
+"text": "Yes, quite a lot. When I was a child, most roads were dirt roads. Now there are new houses and more motorbikes.",
+"chars": 111,
+"credits": 89
+},
+"c-a7137832fb.mp3": {
+"voice": "chris",
+"text": "Not really, to be honest. There aren't many jobs, so most young people move to Hanoi to work.",
+"chars": 93,
+"credits": 74
+},
+"c-6525c1a7c7.mp3": {
+"voice": "chris",
+"text": "Maybe when I'm older. For now, I need to stay near the city because of my job.",
+"chars": 78,
+"credits": 62
+},
+"c-161f3c774a.mp3": {
+"voice": "chris",
+"text": "I live alone in a small rented room near Hanoi. It's not big, but it's cheap and quiet.",
+"chars": 87,
+"credits": 70
+},
+"c-96c30de902.mp3": {
+"voice": "chris",
+"text": "Well, I only have one room, so I'll say my desk. It's next to the window, and I study there every night.",
+"chars": 104,
+"credits": 83
+},
+"c-2996e99df6.mp3": {
+"voice": "chris",
+"text": "I can see a small street and some trees. In the morning, I can hear people selling breakfast outside.",
+"chars": 101,
+"credits": 81
+},
+"c-aa753bb1a1.mp3": {
+"voice": "chris",
+"text": "Yes, I do. We don't talk much, but we always say hello, and they sometimes give me fruit.",
+"chars": 89,
+"credits": 71
+},
+"c-4483d45705.mp3": {
+"voice": "chris",
+"text": "I'd like a small house with a garden. My parents love growing vegetables, so they could enjoy it too.",
+"chars": 101,
+"credits": 81
+},
+"c-927819c95c.mp3": {
+"voice": "chris",
+"text": "I get up at about seven, have a quick breakfast, and ride my motorbike to work. It takes around forty minutes.",
+"chars": 110,
+"credits": 88
+},
+"c-aa9e7d828b.mp3": {
+"voice": "chris",
+"text": "Not at all. I work better at night because it's quiet and nobody sends me messages.",
+"chars": 83,
+"credits": 66
+},
+"c-7af1532f6d.mp3": {
+"voice": "chris",
+"text": "After work, I have dinner and take a short rest. Then I study English for about two hours.",
+"chars": 90,
+"credits": 72
+},
+"c-8b0bba7f89.mp3": {
+"voice": "chris",
+"text": "I try to. I write three things on my phone every morning, but I don't always finish all of them.",
+"chars": 96,
+"credits": 77
+},
+"c-d448e099f1.mp3": {
+"voice": "chris",
+"text": "I'd like to go to bed earlier. I often stay up late, so I feel sleepy the next morning.",
+"chars": 87,
+"credits": 70
+},
+"c-9b349a0bca.mp3": {
+"voice": "chris",
+"text": "I usually read or watch videos about science. I also like building small apps that help me learn.",
+"chars": 97,
+"credits": 78
+},
+"c-2714a483ee.mp3": {
+"voice": "chris",
+"text": "About once or twice a month. We're all busy, so we usually just meet for coffee at the weekend.",
+"chars": 95,
+"credits": 76
+},
+"c-3fffe18986.mp3": {
+"voice": "chris",
+"text": "Yes, I used to fly kites in the rice fields with my friends. We played until it got dark.",
+"chars": 89,
+"credits": 71
+},
+"c-297df2be17.mp3": {
+"voice": "chris",
+"text": "I prefer staying in, especially after a long week. But if my friends call me, I'm happy to go out.",
+"chars": 98,
+"credits": 78
+},
+"c-04071c0bc8.mp3": {
+"voice": "chris",
+"text": "I'd love to learn to swim properly. I can swim a little, but I get tired after a few minutes.",
+"chars": 93,
+"credits": 74
+},
+"c-4c0a87c097.mp3": {
+"voice": "chris",
+"text": "I love noodle soup, especially pho. I can eat it for breakfast, lunch or dinner.",
+"chars": 80,
+"credits": 64
+},
+"c-bd55bd533b.mp3": {
+"voice": "chris",
+"text": "Yes, but I only cook simple things, like eggs, rice and vegetables. It's cheaper and healthier than eating out.",
+"chars": 111,
+"credits": 89
+},
+"c-6aed5cd482.mp3": {
+"voice": "chris",
+"text": "I prefer eating at home because I know what's in my food. I eat out when I'm too tired to cook.",
+"chars": 95,
+"credits": 76
+},
+"c-784914922a.mp3": {
+"voice": "chris",
+"text": "Yes, I don't like very sweet food. If I eat too much cake, I feel sick.",
+"chars": 71,
+"credits": 57
+},
+"c-91f9fe8f52.mp3": {
+"voice": "chris",
+"text": "My grandmother used to make sticky rice for us. The smell in the morning was amazing.",
+"chars": 85,
+"credits": 68
+},
+"c-2e65227d82.mp3": {
+"voice": "chris",
+"text": "I like slow songs with a nice tune. I often listen to them when I'm working because they help me focus.",
+"chars": 103,
+"credits": 82
+},
+"c-2badcce639.mp3": {
+"voice": "chris",
+"text": "Not very often. I watch one or two a month, usually with English subtitles, so I can learn new words.",
+"chars": 101,
+"credits": 81
+},
+"c-12fbf36c89.mp3": {
+"voice": "chris",
+"text": "At home, because I can stop the film and look up a word. But big action films are better at the cinema.",
+"chars": 103,
+"credits": 82
+},
+"c-9e1dc4181b.mp3": {
+"voice": "chris",
+"text": "No, I haven't. I wanted to play the guitar when I was at school, but it was too expensive for us.",
+"chars": 97,
+"credits": 78
+},
+"c-4481f5574b.mp3": {
+"voice": "chris",
+"text": "Yes, it has. I used to like loud music, but now I prefer something calm.",
+"chars": 72,
+"credits": 58
+},
+"c-81fa2aff56.mp3": {
+"voice": "chris",
+"text": "I go by motorbike. It's fast and cheap, but the traffic is terrible in the morning.",
+"chars": 83,
+"credits": 66
+},
+"c-ffe2820c7c.mp3": {
+"voice": "chris",
+"text": "It's getting better. There are more buses now, but they're often late, so most people still ride motorbikes.",
+"chars": 108,
+"credits": 86
+},
+"c-a2ec7c8e40.mp3": {
+"voice": "chris",
+"text": "Yes, I do, but I don't travel much. I usually go somewhere near Hanoi for a day or two.",
+"chars": 87,
+"credits": 70
+},
+"c-23066ae9ee.mp3": {
+"voice": "chris",
+"text": "I went to the beach with my team last summer. We swam, ate seafood and played games all night.",
+"chars": 94,
+"credits": 75
+},
+"c-91d364018c.mp3": {
+"voice": "chris",
+"text": "I'd love to visit Japan. I've heard that it's clean, safe and very beautiful in spring.",
+"chars": 87,
+"credits": 70
+},
+"c-d193433ec9.mp3": {
+"voice": "chris",
+"text": "It's hot and wet in summer, and cold and dry in winter. Right now it's quite cool.",
+"chars": 82,
+"credits": 66
+},
+"c-53b3b1db16.mp3": {
+"voice": "chris",
+"text": "Autumn, definitely. The weather is cool, the sky is clear, and Hanoi looks really beautiful.",
+"chars": 92,
+"credits": 74
+},
+"c-49ca77e3bb.mp3": {
+"voice": "chris",
+"text": "Yes, it does. When it rains all day, I feel lazy and I don't want to go out.",
+"chars": 76,
+"credits": 61
+},
+"c-400e2f56d6.mp3": {
+"voice": "chris",
+"text": "Not really. In June it can be forty degrees, so it's hard to sleep without air conditioning.",
+"chars": 92,
+"credits": 74
+},
+"c-d47efa25cd.mp3": {
+"voice": "chris",
+"text": "I stay at home, make some tea and read. I actually like the sound of the rain.",
+"chars": 78,
+"credits": 62
+},
+"c-30d20e67e9.mp3": {
+"voice": "chris",
+"text": "All the time, to be honest. I use it to learn English, read the news and talk to my family.",
+"chars": 91,
+"credits": 73
+},
+"c-215d538aa0.mp3": {
+"voice": "chris",
+"text": "I mostly use a dictionary and some learning apps. I even built a few of them myself.",
+"chars": 84,
+"credits": 67
+},
+"c-f9d1823559.mp3": {
+"voice": "chris",
+"text": "I think so. Sometimes I pick it up to check one message, and thirty minutes later I'm still on it.",
+"chars": 98,
+"credits": 78
+},
+"c-525f2a9cc5.mp3": {
+"voice": "chris",
+"text": "I first used one at secondary school. I only played games then, but later I became interested in coding.",
+"chars": 104,
+"credits": 83
+},
+"c-b1867d63a8.mp3": {
+"voice": "chris",
+"text": "Yes, I do. It helps me write code faster, but I still have to check everything carefully.",
+"chars": 89,
+"credits": 71
+},
+"c-45ba5710fd.mp3": {
+"voice": "chris",
+"text": "It's quite big. I have two older sisters, and they both have children, so family dinners are always noisy.",
+"chars": 106,
+"credits": 85
+},
+"c-a4800cd8ad.mp3": {
+"voice": "chris",
+"text": "I'm closest to my mother. She works hard, and she always asks me if I've eaten.",
+"chars": 79,
+"credits": 63
+},
+"c-4bdb87f6fd.mp3": {
+"voice": "chris",
+"text": "We like having a big meal together at Tet. We cook, talk and laugh for hours.",
+"chars": 77,
+"credits": 62
+},
+"c-771f4da949.mp3": {
+"voice": "chris",
+"text": "We met at university. We sat next to each other on the first day, and we're still close now.",
+"chars": 92,
+"credits": 74
+},
+"c-e04e3f4e06.mp3": {
+"voice": "chris",
+"text": "I prefer a few close friends. I can tell them anything, and I don't need to pretend.",
+"chars": 84,
+"credits": 67
+},
+"c-bb6ab91a4f.mp3": {
+"voice": "chris",
+"text": "Mainly for work. With better English, I can read documents faster and apply for better jobs.",
+"chars": 92,
+"credits": 74
+},
+"c-1f0828e560.mp3": {
+"voice": "chris",
+"text": "Listening, for sure. I know most of the words, but people join them together, so I miss a lot.",
+"chars": 94,
+"credits": 75
+},
+"c-739b502f64.mp3": {
+"voice": "chris",
+"text": "Yes, I do. I like books about people who had a hard life but never gave up.",
+"chars": 75,
+"credits": 60
+},
+"c-c8b7c822b8.mp3": {
+"voice": "chris",
+"text": "I prefer e-books because I can tap on a word to see its meaning. But paper books are better for my eyes.",
+"chars": 104,
+"credits": 83
+},
+"c-8f1999fd89.mp3": {
+"voice": "chris",
+"text": "I'd like to learn to speak in public. I get nervous when many people look at me.",
+"chars": 80,
+"credits": 64
+},
+"c-28f6d76331.mp3": {
+"voice": "chris",
+"text": "I'd like to talk about my father. He's a builder, and he has worked outside for more than thirty years. When I was a child, I often brought him water at work. I remember one summer day. It was extremely hot, and everyone else had stopped, but he was still fixing one small wall. I asked him why, and he said, \"Somebody will live here, so I have to do it right.\" I didn't understand it then. Now I'm a developer, and I think about him when I check my code again and again. He didn't teach me with long talks. He just showed me. That's why he has influenced me more than anyone else.",
+"chars": 581,
+"credits": 465
+},
+"c-ce8101411e.mp3": {
+"voice": "chris",
+"text": "The place I want to describe is my hometown, Ba Vi. It's about an hour and a half from Hanoi by motorbike, and I go back about once a month. The road is long, but I enjoy the last part because I can see rice fields on both sides. In May, everything turns yellow, and you can smell the rice in the air. When I get home, I don't do anything special. I eat with my family, walk along the river, and go to bed early. It's so quiet that I can hear the frogs at night. I love this place because nobody asks me about work there. After two days, I feel like a new person.",
+"chars": 563,
+"credits": 450
+},
+"c-6314f255d5.mp3": {
+"voice": "chris",
+"text": "I'd like to talk about a difficult project at work. Our customer wanted a new payment system in only six weeks. At first, I was excited, but then everything went wrong. In week four, the system became very slow, and nobody knew why. I stayed late for three nights and drank far too much coffee. Finally, I found the problem. It was one small mistake, and I had written it myself! I felt embarrassed, but I told my team the truth. They weren't angry. We fixed it together and finished on time. It taught me that asking for help early is better than hiding a problem.",
+"chars": 565,
+"credits": 452
+},
+"c-e481d2bd56.mp3": {
+"voice": "chris",
+"text": "I'm going to talk about my motorbike. It's not new. My parents bought it for me when I started university, so it's quite old now. It's black, and it has a few scratches on the left side. I ride it to work every day, and it takes me home to see my family. Once, it stopped in the middle of the road in heavy rain. I pushed it for twenty minutes and felt terrible. Then a stranger came out of his house, fixed it, and didn't take any money. I could buy a better one now, but I don't want to. For me, it's more than a machine. It's part of my life.",
+"chars": 545,
+"credits": 436
+}
+}

@@ -1,0 +1,4924 @@
+[
+{
+"id": "1-1",
+"b": 1,
+"n": 1,
+"title": "Giới thiệu thật ngắn",
+"s": [
+{
+"id": "747623d3f0",
+"t": "I'm from Vietnam.",
+"d": "I'm from *Vietnam.*",
+"v": "Tôi đến từ Việt Nam.",
+"h": "aɪm frəm vi-et-NAAM",
+"g": [
+"weak"
+],
+"a": "j-747623d3f0.mp3"
+},
+{
+"id": "36d48ff95f",
+"t": "I learn English.",
+"d": "I *learn* *English.*",
+"v": "Tôi học tiếng Anh.",
+"h": "aɪ LER-NIŋ-glɪsh",
+"g": [
+"link:cv"
+],
+"a": "j-36d48ff95f.mp3"
+},
+{
+"id": "9ea62ecb49",
+"t": "I live here.",
+"d": "I *live* *here.*",
+"v": "Tôi sống ở đây.",
+"h": "aɪ LIV HIR",
+"g": [],
+"a": "j-9ea62ecb49.mp3"
+},
+{
+"id": "c3ba571468",
+"t": "I'm ready",
+"d": "I'm *ready*",
+"v": "Tôi sẵn sàng rồi.",
+"h": "aɪm RE-di",
+"g": [],
+"a": "j-c3ba571468.mp3"
+},
+{
+"id": "10eaff7844",
+"t": "I'm interested.",
+"d": "I'm *interested.*",
+"v": "Tôi thấy hứng thú.",
+"h": "aɪ-MIN-trə-stɪd",
+"g": [
+"link:cv"
+],
+"a": "j-10eaff7844.mp3"
+},
+{
+"id": "92d855f64e",
+"t": "He's my teacher.",
+"d": "He's my *teacher.*",
+"v": "Thầy ấy là giáo viên của tôi.",
+"h": "hiz maɪ TEE-chər",
+"g": [
+"weak"
+],
+"a": "j-92d855f64e.mp3"
+},
+{
+"id": "c60a4401e5",
+"t": "My old friend.",
+"d": "My *old* *friend.*",
+"v": "Bạn cũ của tôi.",
+"h": "maɪ-YOHL FREND",
+"g": [
+"link:vv",
+"weak",
+"elision:td"
+],
+"a": "j-c60a4401e5.mp3"
+},
+{
+"id": "c88dda5d6c",
+"t": "What's your name?",
+"d": "What's your *name?*",
+"v": "Bạn tên gì?",
+"h": "WʌT-shər NAYM",
+"g": [
+"weak",
+"assim"
+],
+"a": "j-c88dda5d6c.mp3"
+},
+{
+"id": "9ffb4d55db",
+"t": "my office",
+"d": "my *office*",
+"v": "văn phòng của tôi",
+"h": "maɪ-YAA-fɪs",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-9ffb4d55db.mp3"
+},
+{
+"id": "c6871ef69a",
+"t": "free time",
+"d": "*free* *time*",
+"v": "thời gian rảnh",
+"h": "FREE TAɪM",
+"g": [],
+"a": "j-c6871ef69a.mp3"
+}
+],
+"own": [
+{
+"f": "I'm from ___.",
+"v": "Nói quê bạn ở đâu.",
+"e": "I'm from Ba Vi."
+},
+{
+"f": "I learn ___.",
+"v": "Nói một thứ bạn đang học.",
+"e": "I learn English."
+}
+]
+},
+{
+"id": "1-2",
+"b": 1,
+"n": 2,
+"title": "Chào hỏi, lịch sự",
+"s": [
+{
+"id": "5c3e9f7ad0",
+"t": "Good morning.",
+"d": "*Good* *morning.*",
+"v": "Chào buổi sáng.",
+"h": "GʊD MOR-nɪŋ",
+"g": [],
+"a": "j-5c3e9f7ad0.mp3"
+},
+{
+"id": "436f04733e",
+"t": "Good afternoon.",
+"d": "*Good* *afternoon.*",
+"v": "Chào buổi chiều.",
+"h": "Gʊ-dæf-tər-NOON",
+"g": [
+"link:cv"
+],
+"a": "j-436f04733e.mp3"
+},
+{
+"id": "471adfc108",
+"t": "Excuse me.",
+"d": "*Excuse* me.",
+"v": "Xin lỗi, cho tôi hỏi.",
+"h": "ɪk-SKYOOZ mi",
+"g": [
+"weak"
+],
+"a": "j-471adfc108.mp3"
+},
+{
+"id": "25b02b6f1b",
+"t": "You're welcome.",
+"d": "You're *welcome.*",
+"v": "Không có gì.",
+"h": "yər WEL-kəm",
+"g": [
+"weak"
+],
+"a": "j-25b02b6f1b.mp3"
+},
+{
+"id": "cb74f132a2",
+"t": "See you tomorrow.",
+"d": "*See* you *tomorrow.*",
+"v": "Hẹn gặp bạn ngày mai.",
+"h": "SEE yə tə-MAW-ro",
+"g": [
+"weak"
+],
+"a": "j-cb74f132a2.mp3"
+},
+{
+"id": "6ce2fef2e2",
+"t": "All the best.",
+"d": "*All* the *best.*",
+"v": "Chúc mọi điều tốt đẹp.",
+"h": "AAL ðə BEST",
+"g": [
+"weak"
+],
+"a": "j-6ce2fef2e2.mp3"
+},
+{
+"id": "4e956be0c6",
+"t": "Two eggs, please.",
+"d": "*Two* *eggs,* | *please.*",
+"v": "Cho tôi hai quả trứng.",
+"h": "TOO-WEGZ | PLEEZ",
+"g": [
+"link:vv"
+],
+"a": "j-4e956be0c6.mp3"
+},
+{
+"id": "979b7cd459",
+"t": "Wait for me.",
+"d": "*Wait* for me.",
+"v": "Đợi tôi với.",
+"h": "WAYʔ fər-mi",
+"g": [
+"weak",
+"stop:t"
+],
+"a": "j-979b7cd459.mp3"
+},
+{
+"id": "ecbb5ece3f",
+"t": "Come in.",
+"d": "*Come* *in.*",
+"v": "Mời vào.",
+"h": "Kʌ-MIN",
+"g": [
+"link:cv"
+],
+"a": "j-ecbb5ece3f.mp3"
+},
+{
+"id": "7218e2f310",
+"t": "Hold on.",
+"d": "*Hold* *on.*",
+"v": "Đợi chút.",
+"h": "HOHL-DAAN",
+"g": [
+"link:cv"
+],
+"a": "j-7218e2f310.mp3"
+}
+],
+"own": [
+{
+"f": "See you ___.",
+"v": "Hẹn gặp lại ai đó.",
+"e": "See you on Friday."
+},
+{
+"f": "___, please.",
+"v": "Gọi một món ở quán.",
+"e": "One coffee, please."
+}
+]
+},
+{
+"id": "1-3",
+"b": 1,
+"n": 3,
+"title": "Nối hai từ thành một",
+"s": [
+{
+"id": "994fa1b213",
+"t": "do it",
+"d": "*do* *it*",
+"v": "làm đi",
+"h": "du-wɪt",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-994fa1b213.mp3"
+},
+{
+"id": "2a97ab220e",
+"t": "see it",
+"d": "*see* it",
+"v": "nhìn thấy nó",
+"h": "SEE-yɪt",
+"g": [
+"link:vv"
+],
+"a": "j-2a97ab220e.mp3"
+},
+{
+"id": "3f2d515e5a",
+"t": "get up",
+"d": "*get* *up*",
+"v": "thức dậy",
+"h": "GE-ɾʌP",
+"g": [
+"link:cv",
+"flap:t"
+],
+"a": "j-3f2d515e5a.mp3"
+},
+{
+"id": "52f7f7cc6f",
+"t": "go out",
+"d": "*go* *out*",
+"v": "đi ra ngoài",
+"h": "GO-WOWT",
+"g": [
+"link:vv"
+],
+"a": "j-52f7f7cc6f.mp3"
+},
+{
+"id": "cd7594552e",
+"t": "at all",
+"d": "at *all*",
+"v": "(không) chút nào",
+"h": "ə-ɾAAL",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-cd7594552e.mp3"
+},
+{
+"id": "a431a9dbb1",
+"t": "far away",
+"d": "*far* *away*",
+"v": "ở xa",
+"h": "FAA-rə-WAY",
+"g": [
+"link:cv"
+],
+"a": "j-a431a9dbb1.mp3"
+},
+{
+"id": "efde5f0b5f",
+"t": "an apple",
+"d": "an *apple*",
+"v": "một quả táo",
+"h": "ə-NÆ-pəl",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-efde5f0b5f.mp3"
+},
+{
+"id": "6ea7ae9765",
+"t": "check it out",
+"d": "*check* it *out*",
+"v": "xem thử đi",
+"h": "CHE-kɪ-ɾOWT",
+"g": [
+"link:cv",
+"flap:t"
+],
+"a": "j-6ea7ae9765.mp3"
+},
+{
+"id": "c5ce97e9fa",
+"t": "pick it up",
+"d": "*pick* it *up*",
+"v": "nhấc lên",
+"h": "PI-kɪ-ɾʌP",
+"g": [
+"link:cv",
+"flap:t"
+],
+"a": "j-c5ce97e9fa.mp3"
+},
+{
+"id": "5f06336925",
+"t": "turn it off",
+"d": "*turn* it *off*",
+"v": "tắt nó đi",
+"h": "TER-nɪ-ɾAAF",
+"g": [
+"link:cv",
+"flap:t"
+],
+"a": "j-5f06336925.mp3"
+}
+],
+"own": [
+{
+"f": "Pick it ___ / Turn it ___.",
+"v": "Nói 1 câu với đồ vật trước mặt.",
+"e": "Turn it on."
+},
+{
+"f": "get up at ___",
+"v": "Nói giờ bạn thức dậy.",
+"e": "I get up at seven."
+}
+]
+},
+{
+"id": "1-4",
+"b": 1,
+"n": 4,
+"title": "Cụm thời gian, nơi chốn",
+"s": [
+{
+"id": "9ab0437a65",
+"t": "in the morning",
+"d": "in the *morning*",
+"v": "vào buổi sáng",
+"h": "ɪn ðə MOR-nɪŋ",
+"g": [
+"weak"
+],
+"a": "j-9ab0437a65.mp3"
+},
+{
+"id": "6cb1037bd6",
+"t": "at the bank",
+"d": "at the *bank*",
+"v": "ở ngân hàng",
+"h": "əʔ ðə BÆŋK",
+"g": [
+"weak",
+"stop:t"
+],
+"a": "j-6cb1037bd6.mp3"
+},
+{
+"id": "d540754de2",
+"t": "for a week",
+"d": "for a *week*",
+"v": "trong một tuần",
+"h": "fə-rə WEEK",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-d540754de2.mp3"
+},
+{
+"id": "f8b24e0aba",
+"t": "to the office",
+"d": "to the *office*",
+"v": "đến văn phòng",
+"h": "tə ði-YAA-fɪs",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-f8b24e0aba.mp3"
+},
+{
+"id": "715021f979",
+"t": "last night",
+"d": "*last* *night*",
+"v": "tối qua",
+"h": "LÆS NAɪT",
+"g": [
+"elision:td"
+],
+"a": "j-715021f979.mp3"
+},
+{
+"id": "a7f8e7cc0d",
+"t": "just now",
+"d": "*just* *now*",
+"v": "vừa mới đây",
+"h": "JʌS NOW",
+"g": [
+"elision:td"
+],
+"a": "j-a7f8e7cc0d.mp3"
+},
+{
+"id": "4cc7b26462",
+"t": "first time",
+"d": "*first* *time*",
+"v": "lần đầu tiên",
+"h": "FERS TAɪM",
+"g": [
+"elision:td"
+],
+"a": "j-4cc7b26462.mp3"
+},
+{
+"id": "d603bd1a8e",
+"t": "Six months ago.",
+"d": "*Six* *months* *ago.*",
+"v": "Sáu tháng trước.",
+"h": "SIKS MʌNθ-sə-GOH",
+"g": [
+"link:cv"
+],
+"a": "j-d603bd1a8e.mp3"
+},
+{
+"id": "bbce7c8903",
+"t": "half an hour",
+"d": "*half* an *hour*",
+"v": "nửa tiếng",
+"h": "HÆ-fə-NOWR",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-bbce7c8903.mp3"
+},
+{
+"id": "17d2028270",
+"t": "half past six",
+"d": "*half* *past* *six*",
+"v": "6 giờ 30",
+"h": "HÆF PÆS SIKS",
+"g": [
+"elision:td"
+],
+"a": "j-17d2028270.mp3"
+}
+],
+"own": [
+{
+"f": "in the ___",
+"v": "Nói bạn làm gì vào buổi nào.",
+"e": "I study in the evening."
+},
+{
+"f": "last night",
+"v": "Nói một việc tối qua.",
+"e": "I slept late last night."
+}
+]
+},
+{
+"id": "1-5",
+"b": 1,
+"n": 5,
+"title": "Giữ âm cuối",
+"s": [
+{
+"id": "bc0dda86a9",
+"t": "She started early.",
+"d": "She *started* *early.*",
+"v": "Cô ấy bắt đầu sớm.",
+"h": "shi STAR-ɾɪ-DER-li",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-bc0dda86a9.mp3"
+},
+{
+"id": "7f57f3b21d",
+"t": "I won't go.",
+"d": "I *won't* *go.*",
+"v": "Tôi sẽ không đi.",
+"h": "aɪ WOHNʔ GOH",
+"g": [
+"stop:t"
+],
+"a": "j-7f57f3b21d.mp3"
+},
+{
+"id": "e286844d21",
+"t": "I caught it.",
+"d": "I *caught* it.",
+"v": "Tôi bắt được nó.",
+"h": "aɪ KAA-ɾɪt",
+"g": [
+"link:cv",
+"flap:t"
+],
+"a": "j-e286844d21.mp3"
+},
+{
+"id": "541049562a",
+"t": "We thought hard.",
+"d": "We *thought* *hard.*",
+"v": "Chúng tôi đã suy nghĩ kỹ.",
+"h": "wi θAAʔ HARD",
+"g": [
+"weak",
+"stop:t"
+],
+"a": "j-541049562a.mp3"
+},
+{
+"id": "0420562b13",
+"t": "Brush your teeth.",
+"d": "*Brush* your *teeth.*",
+"v": "Đánh răng đi.",
+"h": "BRʌSH yər TEEθ",
+"g": [
+"weak"
+],
+"a": "j-0420562b13.mp3"
+},
+{
+"id": "ea573f4a97",
+"t": "Wash your hands.",
+"d": "*Wash* your *hands.*",
+"v": "Rửa tay đi.",
+"h": "WAASH yər HÆNDZ",
+"g": [
+"weak"
+],
+"a": "j-ea573f4a97.mp3"
+},
+{
+"id": "50cc6f4a64",
+"t": "Dogs chase cats.",
+"d": "*Dogs* *chase* *cats.*",
+"v": "Chó đuổi mèo.",
+"h": "DAAGZ CHAYS KÆTS",
+"g": [],
+"a": "j-50cc6f4a64.mp3"
+},
+{
+"id": "d8471a8cdd",
+"t": "It looks terrific.",
+"d": "It *looks* *terrific.*",
+"v": "Trông tuyệt quá.",
+"h": "ɪʔ LʊKS tə-RI-fɪk",
+"g": [
+"stop:t"
+],
+"a": "j-d8471a8cdd.mp3"
+},
+{
+"id": "c4bf4a47d3",
+"t": "That's exactly right.",
+"d": "That's *exactly* *right.*",
+"v": "Chính xác.",
+"h": "ðÆT-sɪg-ZÆKT-li RAɪT",
+"g": [
+"link:cv"
+],
+"a": "j-c4bf4a47d3.mp3"
+},
+{
+"id": "82248d8fc0",
+"t": "My friends came.",
+"d": "My *friends* *came.*",
+"v": "Các bạn tôi đã đến.",
+"h": "maɪ FRENDZ KAYM",
+"g": [
+"weak"
+],
+"a": "j-82248d8fc0.mp3"
+}
+],
+"own": [
+{
+"f": "I ___ed ...",
+"v": "Nói 1 việc hôm qua, đọc rõ đuôi -ed.",
+"e": "I cooked rice."
+},
+{
+"f": "My ___s are ...",
+"v": "Nói về đồ của bạn, đọc rõ đuôi -s.",
+"e": "My shoes are old."
+}
+]
+},
+{
+"id": "1-6",
+"b": 1,
+"n": 6,
+"title": "Câu mở đầu để có thời gian nghĩ",
+"s": [
+{
+"id": "5df924ef5a",
+"t": "Let me think",
+"d": "*Let* me *think*",
+"v": "Để tôi nghĩ đã",
+"h": "LEʔ mi θIŋK",
+"g": [
+"reduce"
+],
+"a": "j-5df924ef5a.mp3"
+},
+{
+"id": "670faeeaa3",
+"t": "Let me see",
+"d": "*Let* me *see*",
+"v": "Để tôi xem nào",
+"h": "LEʔ mi SEE",
+"g": [
+"reduce"
+],
+"a": "j-670faeeaa3.mp3"
+},
+{
+"id": "ff6dea3979",
+"t": "Well, it depends",
+"d": "*Well,* | it *depends*",
+"v": "À, còn tuỳ",
+"h": "WEL | ɪʔ dɪ-PENDZ",
+"g": [
+"stop:t"
+],
+"a": "j-ff6dea3979.mp3"
+},
+{
+"id": "8b47280165",
+"t": "Well, I guess",
+"d": "*Well,* | I *guess*",
+"v": "À, tôi đoán là",
+"h": "WEL | aɪ GES",
+"g": [],
+"a": "j-8b47280165.mp3"
+},
+{
+"id": "fafab92afe",
+"t": "To be honest",
+"d": "To be *honest*",
+"v": "Thành thật mà nói",
+"h": "tə bi-YAA-nɪst",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-fafab92afe.mp3"
+},
+{
+"id": "b43191a1b3",
+"t": "In my opinion",
+"d": "In my *opinion*",
+"v": "Theo ý kiến của tôi",
+"h": "ɪn maɪ-yə-PI-nyən",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-b43191a1b3.mp3"
+},
+{
+"id": "43a1bd405c",
+"t": "I think that",
+"d": "I *think* *that*",
+"v": "Tôi nghĩ rằng",
+"h": "aɪ θIŋK ðÆT",
+"g": [],
+"a": "j-43a1bd405c.mp3"
+},
+{
+"id": "dc3c09a115",
+"t": "For example",
+"d": "For *example*",
+"v": "Ví dụ",
+"h": "fə-rɪg-ZÆM-pəl",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-dc3c09a115.mp3"
+},
+{
+"id": "ca644c7cee",
+"t": "Sorry, I mean",
+"d": "*Sorry,* | I *mean*",
+"v": "Xin lỗi, ý tôi là",
+"h": "SAW-ri | aɪ MEEN",
+"g": [],
+"a": "j-ca644c7cee.mp3"
+},
+{
+"id": "6e323a3b6f",
+"t": "As a result",
+"d": "As a *result*",
+"v": "Kết quả là",
+"h": "ə-zə rɪ-ZʌLT",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-6e323a3b6f.mp3"
+}
+],
+"own": [
+{
+"f": "To be honest, ___",
+"v": "Nói thật về công việc.",
+"e": "To be honest, I'm tired."
+},
+{
+"f": "In my opinion, ___",
+"v": "Nêu 1 ý kiến ngắn.",
+"e": "In my opinion, it's good."
+}
+]
+},
+{
+"id": "2-1",
+"b": 2,
+"n": 1,
+"title": "Gặp gỡ, giới thiệu",
+"s": [
+{
+"id": "64753c6fe0",
+"t": "Nice to meet you.",
+"d": "*Nice* to *meet* you.",
+"v": "Rất vui được gặp bạn.",
+"h": "NAɪS tə MEE-chə",
+"g": [
+"weak",
+"assim"
+],
+"a": "j-64753c6fe0.mp3"
+},
+{
+"id": "ba4dc84ee6",
+"t": "Let me introduce myself.",
+"d": "*Let* me *introduce* *myself.*",
+"v": "Để tôi tự giới thiệu.",
+"h": "LEʔ mi-yɪn-trə-DOOS maɪ-SELF",
+"g": [
+"link:vv",
+"reduce"
+],
+"a": "j-ba4dc84ee6.mp3"
+},
+{
+"id": "7bc5e7f6b5",
+"t": "Where are you from?",
+"d": "*Where* are you *from?*",
+"v": "Bạn đến từ đâu?",
+"h": "WE-rər-yə FRʌM",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-7bc5e7f6b5.mp3"
+},
+{
+"id": "2de2a7e239",
+"t": "I have one brother.",
+"d": "I have *one* *brother.*",
+"v": "Tôi có một anh em trai.",
+"h": "aɪ həv WʌN BRʌ-ðər",
+"g": [
+"weak"
+],
+"a": "j-2de2a7e239.mp3"
+},
+{
+"id": "9c20e16d93",
+"t": "My brother is a doctor.",
+"d": "My *brother* is a *doctor.*",
+"v": "Anh trai tôi là bác sĩ.",
+"h": "maɪ BRʌ-ðə-rɪ-zə DAAK-tər",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-9c20e16d93.mp3"
+},
+{
+"id": "624a9f82b4",
+"t": "I work in an office.",
+"d": "I *work* in an *office.*",
+"v": "Tôi làm việc trong văn phòng.",
+"h": "aɪ WER-kɪ-nə-NAA-fɪs",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-624a9f82b4.mp3"
+},
+{
+"id": "ac253675f8",
+"t": "I work for a bank",
+"d": "I *work* for a *bank*",
+"v": "Tôi làm việc cho một ngân hàng.",
+"h": "aɪ WERK fə-rə BÆŋK",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-ac253675f8.mp3"
+},
+{
+"id": "f7f8665b7e",
+"t": "I'm learning English at night.",
+"d": "I'm *learning* *English* at *night.*",
+"v": "Tôi học tiếng Anh vào buổi tối.",
+"h": "aɪm LER-nɪŋ-Iŋ-glɪ-shəʔ NAɪT",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-f7f8665b7e.mp3"
+},
+{
+"id": "a60cb64aa0",
+"t": "We moved here last year.",
+"d": "We *moved* *here* *last* *year.*",
+"v": "Chúng tôi chuyển đến đây năm ngoái.",
+"h": "wi MOOV HIR LÆS-CHIR",
+"g": [
+"weak",
+"elision:td",
+"assim"
+],
+"a": "j-a60cb64aa0.mp3"
+},
+{
+"id": "aab3f9608c",
+"t": "She is my best friend.",
+"d": "She is my *best* *friend.*",
+"v": "Cô ấy là bạn thân nhất của tôi.",
+"h": "shi-yɪz maɪ BES FREND",
+"g": [
+"link:vv",
+"weak",
+"elision:td"
+],
+"a": "j-aab3f9608c.mp3"
+}
+],
+"own": [
+{
+"f": "I have ___ sister(s).",
+"v": "Nói bạn có mấy anh chị em.",
+"e": "I have two sisters."
+},
+{
+"f": "I work as a ___.",
+"v": "Nói nghề của bạn.",
+"e": "I work as a developer."
+}
+]
+},
+{
+"id": "2-2",
+"b": 2,
+"n": 2,
+"title": "Nhà và gia đình",
+"s": [
+{
+"id": "70382c3e21",
+"t": "This is our house.",
+"d": "*This* is our *house.*",
+"v": "Đây là nhà chúng tôi.",
+"h": "ðɪ-sɪ-zar HOWS",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-70382c3e21.mp3"
+},
+{
+"id": "dbb067ff85",
+"t": "My father cooks dinner.",
+"d": "My *father* *cooks* *dinner.*",
+"v": "Bố tôi nấu bữa tối.",
+"h": "maɪ FAA-ðər KʊKS DI-nər",
+"g": [
+"weak"
+],
+"a": "j-dbb067ff85.mp3"
+},
+{
+"id": "c886ee7fdd",
+"t": "His room is a mess.",
+"d": "His *room* is a *mess.*",
+"v": "Phòng anh ấy bừa bộn.",
+"h": "hɪz ROO-mɪ-zə MES",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-c886ee7fdd.mp3"
+},
+{
+"id": "2c75a311eb",
+"t": "Please keep the room clean.",
+"d": "*Please* *keep* the *room* *clean.*",
+"v": "Hãy giữ phòng sạch sẽ.",
+"h": "PLEEZ KEEP ðə ROOM KLEEN",
+"g": [
+"weak"
+],
+"a": "j-2c75a311eb.mp3"
+},
+{
+"id": "1acceb9b06",
+"t": "Dad usually cooks on Sundays.",
+"d": "*Dad* *usually* *cooks* on *Sundays.*",
+"v": "Bố thường nấu ăn vào Chủ nhật.",
+"h": "DÆD YOO-zhə-li KʊK-san SʌN-deyz",
+"g": [
+"link:cv"
+],
+"a": "j-1acceb9b06.mp3"
+},
+{
+"id": "01b39866d4",
+"t": "We often eat at home.",
+"d": "We *often* *eat* at *home.*",
+"v": "Chúng tôi hay ăn ở nhà.",
+"h": "wi-YAA-fə-NEE-ɾəʔ HOHM",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-01b39866d4.mp3"
+},
+{
+"id": "4192d702ff",
+"t": "He has his own room.",
+"d": "He has his *own* *room.*",
+"v": "Anh ấy có phòng riêng.",
+"h": "hi hə-zɪ-ZOHN ROOM",
+"g": [
+"link:cv",
+"weak",
+"elision:h"
+],
+"a": "j-4192d702ff.mp3"
+},
+{
+"id": "c1cc9f09b4",
+"t": "I love my little sister.",
+"d": "I *love* my *little* *sister.*",
+"v": "Tôi thương em gái nhỏ của tôi.",
+"h": "aɪ LʌV maɪ LI-ɾəl SI-stər",
+"g": [
+"weak",
+"flap:t"
+],
+"a": "j-c1cc9f09b4.mp3"
+},
+{
+"id": "f8cd8aa17b",
+"t": "This room is very warm.",
+"d": "*This* *room* is *very* *warm.*",
+"v": "Phòng này rất ấm.",
+"h": "ðɪs ROO-mɪz VE-ri WORM",
+"g": [
+"link:cv"
+],
+"a": "j-f8cd8aa17b.mp3"
+},
+{
+"id": "2ea44640d8",
+"t": "My grandmother is seventy now.",
+"d": "My *grandmother* is *seventy* *now.*",
+"v": "Bà tôi năm nay bảy mươi tuổi.",
+"h": "maɪ GRÆN-mʌ-ðə-rɪz SE-vən-ɾi NOW",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-2ea44640d8.mp3"
+}
+],
+"own": [
+{
+"f": "My room is ___.",
+"v": "Tả phòng của bạn.",
+"e": "My room is small."
+},
+{
+"f": "My mother ___ every day.",
+"v": "Nói mẹ bạn hay làm gì.",
+"e": "My mother cooks every day."
+}
+]
+},
+{
+"id": "2-3",
+"b": 2,
+"n": 3,
+"title": "Thói quen hằng ngày",
+"s": [
+{
+"id": "0de25eb6ba",
+"t": "I wake up at six.",
+"d": "I *wake* *up* at *six.*",
+"v": "Tôi thức dậy lúc sáu giờ.",
+"h": "aɪ WAY-Kʌ-pəʔ SIKS",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-0de25eb6ba.mp3"
+},
+{
+"id": "1c0a5e381f",
+"t": "I drink coffee every morning.",
+"d": "I *drink* *coffee* *every* *morning.*",
+"v": "Sáng nào tôi cũng uống cà phê.",
+"h": "aɪ DRIŋ KAA-fi-YEV-ri MOR-nɪŋ",
+"g": [
+"link:vv",
+"link:cc"
+],
+"a": "j-1c0a5e381f.mp3"
+},
+{
+"id": "56a754db55",
+"t": "I got up early today.",
+"d": "I *got* *up* *early* *today.*",
+"v": "Hôm nay tôi dậy sớm.",
+"h": "aɪ GAA-ɾʌ-PER-li tə-DAY",
+"g": [
+"link:cv",
+"flap:t"
+],
+"a": "j-56a754db55.mp3"
+},
+{
+"id": "0203c5b12a",
+"t": "I do exercise every morning.",
+"d": "I do *exercise* *every* *morning.*",
+"v": "Sáng nào tôi cũng tập thể dục.",
+"h": "aɪ du-WEK-sər-saɪ-ZEV-ri MOR-nɪŋ",
+"g": [
+"link:cv",
+"link:vv",
+"weak"
+],
+"a": "j-0203c5b12a.mp3"
+},
+{
+"id": "d9a714e8a7",
+"t": "I sometimes walk to school.",
+"d": "I *sometimes* *walk* to *school.*",
+"v": "Thỉnh thoảng tôi đi bộ đến trường.",
+"h": "aɪ SʌM-taɪmz WAAK tə SKOOL",
+"g": [
+"weak"
+],
+"a": "j-d9a714e8a7.mp3"
+},
+{
+"id": "2f6e67f8ae",
+"t": "I watch TV after dinner.",
+"d": "I *watch* *TV* *after* *dinner.*",
+"v": "Tôi xem TV sau bữa tối.",
+"h": "aɪ WAACH ti-VEE-YÆF-tər DI-nər",
+"g": [
+"link:vv"
+],
+"a": "j-2f6e67f8ae.mp3"
+},
+{
+"id": "b4d7423e08",
+"t": "I eat fruit every day.",
+"d": "I *eat* *fruit* *every* *day.*",
+"v": "Ngày nào tôi cũng ăn trái cây.",
+"h": "aɪ-YEEʔ FROO-ɾEV-ri DAY",
+"g": [
+"link:cv",
+"link:vv",
+"flap:t",
+"stop:t"
+],
+"a": "j-b4d7423e08.mp3"
+},
+{
+"id": "c78cabc809",
+"t": "I go swimming every week.",
+"d": "I *go* *swimming* *every* *week.*",
+"v": "Tuần nào tôi cũng đi bơi.",
+"h": "aɪ GOH SWI-mɪŋ-EV-ri WEEK",
+"g": [
+"link:cv"
+],
+"a": "j-c78cabc809.mp3"
+},
+{
+"id": "8eed9ca7ce",
+"t": "I went to bed early.",
+"d": "I *went* to *bed* *early.*",
+"v": "Tôi đi ngủ sớm.",
+"h": "aɪ WEN-tə BE-DER-li",
+"g": [
+"link:cv",
+"link:cc",
+"weak"
+],
+"a": "j-8eed9ca7ce.mp3"
+},
+{
+"id": "9445c0edd1",
+"t": "We leave home at seven.",
+"d": "We *leave* *home* at *seven.*",
+"v": "Chúng tôi rời nhà lúc bảy giờ.",
+"h": "wi LEEV HOH-məʔ SE-vən",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-9445c0edd1.mp3"
+}
+],
+"own": [
+{
+"f": "I wake up at ___.",
+"v": "Nói giờ dậy thật của bạn.",
+"e": "I wake up at seven."
+},
+{
+"f": "I ___ every night.",
+"v": "Nói việc tối nào bạn cũng làm.",
+"e": "I study every night."
+}
+]
+},
+{
+"id": "2-4",
+"b": 2,
+"n": 4,
+"title": "Đi làm, đi học",
+"s": [
+{
+"id": "e3ef1ea4c5",
+"t": "I feel pressure at work.",
+"d": "I *feel* *pressure* at *work.*",
+"v": "Tôi thấy áp lực trong công việc.",
+"h": "aɪ FEEL PRE-shə-rəʔ WERK",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-e3ef1ea4c5.mp3"
+},
+{
+"id": "2ae362ca3c",
+"t": "He has a full-time job.",
+"d": "He has a *full-time* *job.*",
+"v": "Anh ấy có việc làm toàn thời gian.",
+"h": "hi hə-zə fʊl-TAɪM JAAB",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-2ae362ca3c.mp3"
+},
+{
+"id": "1fc76f9d89",
+"t": "My boss is very kind.",
+"d": "My *boss* is *very* *kind.*",
+"v": "Sếp của tôi rất tốt.",
+"h": "maɪ BAA-sɪz VE-ri KAɪND",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-1fc76f9d89.mp3"
+},
+{
+"id": "479cd08fff",
+"t": "Our company has fifty employees.",
+"d": "Our *company* has *fifty* *employees.*",
+"v": "Công ty chúng tôi có năm mươi nhân viên.",
+"h": "ar KʌM-pə-ni həz FIF-ti-yɪm-PLOY-iz",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-479cd08fff.mp3"
+},
+{
+"id": "35498b9c81",
+"t": "I am tired after work.",
+"d": "I am *tired* *after* *work.*",
+"v": "Tôi mệt sau giờ làm.",
+"h": "aɪ-yəm TAɪR-DÆF-tər WERK",
+"g": [
+"link:cv",
+"link:vv",
+"weak"
+],
+"a": "j-35498b9c81.mp3"
+},
+{
+"id": "92b22359b6",
+"t": "We go out after work.",
+"d": "We *go* *out* *after* *work.*",
+"v": "Chúng tôi đi chơi sau giờ làm.",
+"h": "wi GO-WOW-ɾÆF-tər WERK",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t"
+],
+"a": "j-92b22359b6.mp3"
+},
+{
+"id": "f7dc67a702",
+"t": "My office is over there.",
+"d": "My *office* is *over* *there.*",
+"v": "Văn phòng của tôi ở đằng kia.",
+"h": "maɪ-YAA-fɪ-sɪ-ZOH-vər ðER",
+"g": [
+"link:cv",
+"link:vv",
+"weak"
+],
+"a": "j-f7dc67a702.mp3"
+},
+{
+"id": "6d8656af33",
+"t": "He has multiple jobs.",
+"d": "He has *multiple* *jobs.*",
+"v": "Anh ấy làm nhiều việc cùng lúc.",
+"h": "hi həz MʌL-tə-pəl JAABZ",
+"g": [
+"weak"
+],
+"a": "j-6d8656af33.mp3"
+},
+{
+"id": "469ab2a0de",
+"t": "Math is my favorite subject.",
+"d": "*Math* is my *favorite* *subject.*",
+"v": "Toán là môn tôi thích nhất.",
+"h": "MÆ-θɪz maɪ FAYV-rəʔ SʌB-jekt",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-469ab2a0de.mp3"
+},
+{
+"id": "08728f6612",
+"t": "She takes an online class.",
+"d": "She *takes* an *online* *class.*",
+"v": "Cô ấy học một lớp trực tuyến.",
+"h": "shi TAYK-sə-NAAN-laɪn KLÆS",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-08728f6612.mp3"
+}
+],
+"own": [
+{
+"f": "My boss is ___.",
+"v": "Tả sếp của bạn.",
+"e": "My boss is friendly."
+},
+{
+"f": "I am ___ after work.",
+"v": "Nói bạn thấy thế nào sau giờ làm.",
+"e": "I am hungry after work."
+}
+]
+},
+{
+"id": "2-5",
+"b": 2,
+"n": 5,
+"title": "Ăn uống",
+"s": [
+{
+"id": "9154ef7459",
+"t": "I prefer tea to coffee.",
+"d": "I *prefer* *tea* to *coffee.*",
+"v": "Tôi thích trà hơn cà phê.",
+"h": "aɪ prɪ-FER TEE tə KAA-fi",
+"g": [
+"weak"
+],
+"a": "j-9154ef7459.mp3"
+},
+{
+"id": "76b25dd475",
+"t": "I drink tea with milk.",
+"d": "I *drink* *tea* with *milk.*",
+"v": "Tôi uống trà với sữa.",
+"h": "aɪ DRIŋK TEE wɪð MILK",
+"g": [],
+"a": "j-76b25dd475.mp3"
+},
+{
+"id": "120fed5bcb",
+"t": "The food was excellent.",
+"d": "The *food* was *excellent.*",
+"v": "Đồ ăn rất tuyệt.",
+"h": "ðə FOOD wə-ZEK-sə-lənt",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-120fed5bcb.mp3"
+},
+{
+"id": "55228d3934",
+"t": "We had chicken for lunch.",
+"d": "We had *chicken* for *lunch.*",
+"v": "Chúng tôi ăn trưa món gà.",
+"h": "wi həd CHI-kɪn fər LʌNCH",
+"g": [
+"weak"
+],
+"a": "j-55228d3934.mp3"
+},
+{
+"id": "c56727e4c4",
+"t": "I do not eat meat.",
+"d": "I do *not* *eat* *meat.*",
+"v": "Tôi không ăn thịt.",
+"h": "aɪ də NAA-ɾEEʔ MEET",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-c56727e4c4.mp3"
+},
+{
+"id": "0fa727f531",
+"t": "Fruit is healthy and cheap.",
+"d": "*Fruit* is *healthy* and *cheap.*",
+"v": "Trái cây vừa tốt vừa rẻ.",
+"h": "FROO-ɾɪz HEL-θi-yən CHEEP",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t"
+],
+"a": "j-0fa727f531.mp3"
+},
+{
+"id": "96914092ed",
+"t": "Dad likes to cook dinner.",
+"d": "*Dad* *likes* to *cook* *dinner.*",
+"v": "Bố thích nấu bữa tối.",
+"h": "DÆD LAɪKS tə KʊK DI-nər",
+"g": [
+"weak"
+],
+"a": "j-96914092ed.mp3"
+},
+{
+"id": "9a8651ec95",
+"t": "I'd like a hot dog.",
+"d": "I'd *like* a *hot* *dog.*",
+"v": "Tôi muốn một cái bánh mì kẹp xúc xích.",
+"h": "aɪd LAɪ-kə HAAʔ DAAG",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-9a8651ec95.mp3"
+},
+{
+"id": "dae307f918",
+"t": "I actually like this soup.",
+"d": "I *actually* *like* *this* *soup.*",
+"v": "Thật ra tôi thích món súp này.",
+"h": "aɪ-YÆK-chə-li LAɪK ðɪ-SOOP",
+"g": [
+"link:vv",
+"link:cc"
+],
+"a": "j-dae307f918.mp3"
+},
+{
+"id": "af66d3f66f",
+"t": "Do you want some tea?",
+"d": "Do you *want* *some* *tea?*",
+"v": "Bạn có muốn uống chút trà không?",
+"h": "də yə WAANT səm TEE",
+"g": [
+"weak"
+],
+"a": "j-af66d3f66f.mp3"
+}
+],
+"own": [
+{
+"f": "I prefer ___ to ___.",
+"v": "So sánh hai món.",
+"e": "I prefer rice to bread."
+},
+{
+"f": "I had ___ for lunch.",
+"v": "Nói bữa trưa của bạn.",
+"e": "I had noodles for lunch."
+}
+]
+},
+{
+"id": "2-6",
+"b": 2,
+"n": 6,
+"title": "Sở thích",
+"s": [
+{
+"id": "cd657f1d08",
+"t": "Photography is my favorite hobby.",
+"d": "*Photography* is my *favorite* *hobby.*",
+"v": "Chụp ảnh là sở thích lớn nhất của tôi.",
+"h": "fə-TAA-grə-fi-yɪz maɪ FAYV-rəʔ HAA-bi",
+"g": [
+"link:vv",
+"weak",
+"stop:t"
+],
+"a": "j-cd657f1d08.mp3"
+},
+{
+"id": "2eef2b3a9e",
+"t": "Soccer is my favorite sport.",
+"d": "*Soccer* is my *favorite* *sport.*",
+"v": "Bóng đá là môn tôi thích nhất.",
+"h": "SAA-kə-rɪz maɪ FAYV-rəʔ SPORT",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-2eef2b3a9e.mp3"
+},
+{
+"id": "f1f827ab67",
+"t": "I love pop music.",
+"d": "I *love* *pop* *music.*",
+"v": "Tôi thích nhạc pop.",
+"h": "aɪ LʌV PAAP MYOO-zɪk",
+"g": [],
+"a": "j-f1f827ab67.mp3"
+},
+{
+"id": "2d0796cb4e",
+"t": "I enjoy swimming on weekends.",
+"d": "I *enjoy* *swimming* on *weekends.*",
+"v": "Tôi thích đi bơi cuối tuần.",
+"h": "aɪ-yɪn-JOY SWI-mɪŋ-an WEE-kendz",
+"g": [
+"link:cv",
+"link:vv"
+],
+"a": "j-2d0796cb4e.mp3"
+},
+{
+"id": "114b8fe9b9",
+"t": "I like to walk alone.",
+"d": "I *like* to *walk* *alone.*",
+"v": "Tôi thích đi bộ một mình.",
+"h": "aɪ LAɪK tə WAA-kə-LOHN",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-114b8fe9b9.mp3"
+},
+{
+"id": "e769432797",
+"t": "I like to write poems.",
+"d": "I *like* to *write* *poems.*",
+"v": "Tôi thích làm thơ.",
+"h": "aɪ LAɪK tə RAɪʔ POH-əmz",
+"g": [
+"weak",
+"stop:t"
+],
+"a": "j-e769432797.mp3"
+},
+{
+"id": "86ba192415",
+"t": "I like this song.",
+"d": "I *like* *this* *song.*",
+"v": "Tôi thích bài hát này.",
+"h": "aɪ LAɪK ðɪ-SAAŋ",
+"g": [
+"link:cc"
+],
+"a": "j-86ba192415.mp3"
+},
+{
+"id": "249d83418c",
+"t": "I trust my best friend.",
+"d": "I *trust* my *best* *friend.*",
+"v": "Tôi tin bạn thân của mình.",
+"h": "aɪ TRʌS maɪ BES FREND",
+"g": [
+"weak",
+"elision:td"
+],
+"a": "j-249d83418c.mp3"
+},
+{
+"id": "b603ae820c",
+"t": "Swimming is a fun activity.",
+"d": "*Swimming* is a *fun* *activity.*",
+"v": "Bơi là một hoạt động vui.",
+"h": "SWI-mɪŋ-ɪ-zə Fʌ-næk-TI-və-ɾi",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-b603ae820c.mp3"
+},
+{
+"id": "4def0f63a4",
+"t": "Blue is my favourite color.",
+"d": "*Blue* is my *favourite* *color.*",
+"v": "Xanh dương là màu tôi thích nhất.",
+"h": "BLOO-wɪz maɪ FAYV-rəʔ Kʌ-lər",
+"g": [
+"link:vv",
+"weak",
+"stop:t"
+],
+"a": "j-4def0f63a4.mp3"
+}
+],
+"own": [
+{
+"f": "___ is my favorite hobby.",
+"v": "Nói sở thích của bạn.",
+"e": "Reading is my favorite hobby."
+},
+{
+"f": "I enjoy ___ing on weekends.",
+"v": "Nói cuối tuần bạn thích làm gì.",
+"e": "I enjoy sleeping on weekends."
+}
+]
+},
+{
+"id": "2-7",
+"b": 2,
+"n": 7,
+"title": "Đi lại, thời tiết",
+"s": [
+{
+"id": "3ff6c86032",
+"t": "Traffic is heavy this morning.",
+"d": "*Traffic* is *heavy* *this* *morning.*",
+"v": "Sáng nay đường đông.",
+"h": "TRÆ-fɪ-kɪz HE-vi ðɪs MOR-nɪŋ",
+"g": [
+"link:cv"
+],
+"a": "j-3ff6c86032.mp3"
+},
+{
+"id": "7e5c8375d3",
+"t": "My father drives to work.",
+"d": "My *father* *drives* to *work.*",
+"v": "Bố tôi lái xe đi làm.",
+"h": "maɪ FAA-ðər DRAɪVZ tə WERK",
+"g": [
+"weak"
+],
+"a": "j-7e5c8375d3.mp3"
+},
+{
+"id": "8dd188df04",
+"t": "Our flight leaves at nine.",
+"d": "Our *flight* *leaves* at *nine.*",
+"v": "Chuyến bay của chúng tôi cất cánh lúc chín giờ.",
+"h": "ar FLAɪʔ LEEV-zəʔ NAɪN",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-8dd188df04.mp3"
+},
+{
+"id": "3d84849568",
+"t": "The weather is nice today.",
+"d": "The *weather* is *nice* *today.*",
+"v": "Hôm nay thời tiết đẹp.",
+"h": "ðə WE-ðə-rɪz NAɪS tə-DAY",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-3d84849568.mp3"
+},
+{
+"id": "7cb378d47a",
+"t": "It's been cold all week.",
+"d": "It's been *cold* *all* *week.*",
+"v": "Trời lạnh cả tuần nay.",
+"h": "ɪts bən KOHL-DAAL WEEK",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-7cb378d47a.mp3"
+},
+{
+"id": "87ae3a34ca",
+"t": "Vietnam is a beautiful country.",
+"d": "*Vietnam* is a *beautiful* *country.*",
+"v": "Việt Nam là một đất nước đẹp.",
+"h": "vi-et-NAA-mɪ-zə BYOO-ɾə-fəl KʌN-tri",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-87ae3a34ca.mp3"
+},
+{
+"id": "d70b9567d4",
+"t": "She lives in northern Vietnam.",
+"d": "She *lives* in *northern* *Vietnam.*",
+"v": "Cô ấy sống ở miền Bắc Việt Nam.",
+"h": "shi LIV-zɪ-NOR-ðərn vi-et-NAAM",
+"g": [
+"link:cv",
+"link:cc",
+"weak"
+],
+"a": "j-d70b9567d4.mp3"
+},
+{
+"id": "e24d201563",
+"t": "We walked on the beach.",
+"d": "We *walked* on the *beach.*",
+"v": "Chúng tôi đi dạo trên bãi biển.",
+"h": "wi WAAK-tan ðə BEECH",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-e24d201563.mp3"
+},
+{
+"id": "be50ee3723",
+"t": "Is it far from here?",
+"d": "Is it *far* from *here?*",
+"v": "Có xa đây không?",
+"h": "ɪ-zɪʔ FAR frəm HIR",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-be50ee3723.mp3"
+},
+{
+"id": "caf29b88e9",
+"t": "I'm at the bus stop.",
+"d": "I'm at the *bus* *stop.*",
+"v": "Tôi đang ở trạm xe buýt.",
+"h": "aɪ-məʔ ðə BʌS STAAP",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-caf29b88e9.mp3"
+}
+],
+"own": [
+{
+"f": "Traffic is ___ in my city.",
+"v": "Tả giao thông nơi bạn ở.",
+"e": "Traffic is terrible in my city."
+},
+{
+"f": "The weather is ___ today.",
+"v": "Tả thời tiết hôm nay.",
+"e": "The weather is cold today."
+}
+]
+},
+{
+"id": "2-8",
+"b": 2,
+"n": 8,
+"title": "Chuyện đã qua",
+"s": [
+{
+"id": "a61b4ff841",
+"t": "I saw him yesterday.",
+"d": "I *saw* him *yesterday.*",
+"v": "Hôm qua tôi gặp anh ấy.",
+"h": "aɪ SAA ɪm YE-stər-dey",
+"g": [
+"weak",
+"elision:h"
+],
+"a": "j-a61b4ff841.mp3"
+},
+{
+"id": "8cfd8c22d3",
+"t": "I've lost my phone.",
+"d": "I've *lost* my *phone.*",
+"v": "Tôi làm mất điện thoại rồi.",
+"h": "aɪv LAAS maɪ FOHN",
+"g": [
+"weak",
+"elision:td"
+],
+"a": "j-8cfd8c22d3.mp3"
+},
+{
+"id": "a4c1bdfc49",
+"t": "I locked the car.",
+"d": "I *locked* the *car.*",
+"v": "Tôi khóa xe rồi.",
+"h": "aɪ LAAK ðə KAR",
+"g": [
+"weak",
+"elision:td"
+],
+"a": "j-a4c1bdfc49.mp3"
+},
+{
+"id": "8881ef3dfb",
+"t": "I packed my bag.",
+"d": "I *packed* my *bag.*",
+"v": "Tôi đã xếp đồ vào túi.",
+"h": "aɪ PÆK maɪ BÆG",
+"g": [
+"weak",
+"elision:td"
+],
+"a": "j-8881ef3dfb.mp3"
+},
+{
+"id": "8e9fda440f",
+"t": "He asked about the price.",
+"d": "He *asked* *about* the *price.*",
+"v": "Anh ấy đã hỏi về giá.",
+"h": "hi-YÆSK-tə-BOWʔ ðə PRAɪS",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"stop:t"
+],
+"a": "j-8e9fda440f.mp3"
+},
+{
+"id": "797c3a7587",
+"t": "She turned eighteen last week.",
+"d": "She *turned* *eighteen* *last* *week.*",
+"v": "Cô ấy vừa tròn mười tám tuổi tuần trước.",
+"h": "shi TERN-dey-TEEN LÆS WEEK",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-797c3a7587.mp3"
+},
+{
+"id": "36202b1d16",
+"t": "We had a long conversation.",
+"d": "We had a *long* *conversation.*",
+"v": "Chúng tôi đã nói chuyện rất lâu.",
+"h": "wi hə-də LAAŋ kan-vər-SAY-shən",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-36202b1d16.mp3"
+},
+{
+"id": "f095f573d2",
+"t": "She passed the test easily.",
+"d": "She *passed* the *test* *easily.*",
+"v": "Cô ấy thi đỗ dễ dàng.",
+"h": "shi PÆS ðə TES-TEE-zə-li",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-f095f573d2.mp3"
+},
+{
+"id": "0eb5602cba",
+"t": "I heard good news today.",
+"d": "I *heard* *good* *news* *today.*",
+"v": "Hôm nay tôi nghe được tin vui.",
+"h": "aɪ HERD GʊD NOOZ tə-DAY",
+"g": [],
+"a": "j-0eb5602cba.mp3"
+},
+{
+"id": "9adcbe1bfc",
+"t": "We eventually found the hotel.",
+"d": "We *eventually* *found* the *hotel.*",
+"v": "Cuối cùng chúng tôi cũng tìm thấy khách sạn.",
+"h": "wi-yɪ-VEN-chu-ə-li FOWN ðə ho-TEL",
+"g": [
+"link:vv",
+"weak",
+"elision:td"
+],
+"a": "j-9adcbe1bfc.mp3"
+}
+],
+"own": [
+{
+"f": "I ___ yesterday.",
+"v": "Nói một việc hôm qua.",
+"e": "I fixed a bug yesterday."
+},
+{
+"f": "I've lost my ___.",
+"v": "Nói một thứ bạn từng làm mất.",
+"e": "I've lost my keys."
+}
+]
+},
+{
+"id": "2-9",
+"b": 2,
+"n": 9,
+"title": "Ý kiến, cảm xúc",
+"s": [
+{
+"id": "46e98bedbc",
+"t": "I totally agree with you.",
+"d": "I *totally* *agree* with you.",
+"v": "Tôi hoàn toàn đồng ý với bạn.",
+"h": "aɪ TOH-ɾə-li-yə-GREE wɪð-yə",
+"g": [
+"link:vv",
+"weak",
+"flap:t"
+],
+"a": "j-46e98bedbc.mp3"
+},
+{
+"id": "bce6d202f4",
+"t": "That is a good idea.",
+"d": "That is a *good* *idea.*",
+"v": "Đó là ý hay.",
+"h": "ðÆ-ɾɪ-zə Gʊ-daɪ-DEE-ə",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-bce6d202f4.mp3"
+},
+{
+"id": "ec8166290f",
+"t": "I have mixed feelings.",
+"d": "I have *mixed* *feelings.*",
+"v": "Tôi có cảm xúc lẫn lộn.",
+"h": "aɪ həv MIKS FEE-lɪŋz",
+"g": [
+"weak",
+"elision:td"
+],
+"a": "j-ec8166290f.mp3"
+},
+{
+"id": "15a3f78328",
+"t": "I am slightly tired.",
+"d": "I am *slightly* *tired.*",
+"v": "Tôi hơi mệt.",
+"h": "aɪ-yəm SLAɪT-li TAɪRD",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-15a3f78328.mp3"
+},
+{
+"id": "cb0ecb0a60",
+"t": "I appreciate your help.",
+"d": "I *appreciate* your *help.*",
+"v": "Tôi rất cảm ơn bạn đã giúp.",
+"h": "aɪ-yə-PREE-shi-ey-chər HELP",
+"g": [
+"link:vv",
+"weak",
+"assim"
+],
+"a": "j-cb0ecb0a60.mp3"
+},
+{
+"id": "c2a8bd3f13",
+"t": "This is a serious problem.",
+"d": "*This* is a *serious* *problem.*",
+"v": "Đây là vấn đề nghiêm trọng.",
+"h": "ðɪ-sɪ-zə SI-ri-əs PRAA-bləm",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-c2a8bd3f13.mp3"
+},
+{
+"id": "f3920aa243",
+"t": "The price is very reasonable.",
+"d": "The *price* is *very* *reasonable.*",
+"v": "Giá rất hợp lý.",
+"h": "ðə PRAɪ-sɪz VE-ri REE-zə-nə-bəl",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-f3920aa243.mp3"
+},
+{
+"id": "15ab883a93",
+"t": "I absolutely love this song.",
+"d": "I *absolutely* *love* *this* *song.*",
+"v": "Tôi cực kỳ thích bài hát này.",
+"h": "aɪ-yæb-sə-LOOT-li LʌV ðɪ-SAAŋ",
+"g": [
+"link:vv",
+"link:cc"
+],
+"a": "j-15ab883a93.mp3"
+},
+{
+"id": "b2f29241fd",
+"t": "I feel lucky today.",
+"d": "I *feel* *lucky* *today.*",
+"v": "Hôm nay tôi thấy may mắn.",
+"h": "aɪ FEEL Lʌ-ki tə-DAY",
+"g": [],
+"a": "j-b2f29241fd.mp3"
+},
+{
+"id": "3484595ad4",
+"t": "In general, I agree.",
+"d": "In *general,* | I *agree.*",
+"v": "Nhìn chung, tôi đồng ý.",
+"h": "ɪn JE-nə-rəl | aɪ-yə-GREE",
+"g": [
+"link:vv"
+],
+"a": "j-3484595ad4.mp3"
+}
+],
+"own": [
+{
+"f": "I totally agree that ___.",
+"v": "Đồng ý với một ý.",
+"e": "I totally agree that sleep is important."
+},
+{
+"f": "I feel ___ today.",
+"v": "Nói cảm xúc hôm nay.",
+"e": "I feel happy today."
+}
+]
+},
+{
+"id": "2-10",
+"b": 2,
+"n": 10,
+"title": "Câu đệm, xin nhắc lại",
+"s": [
+{
+"id": "3093446ec4",
+"t": "That's a good question",
+"d": "That's a *good* *question*",
+"v": "Câu hỏi hay đấy",
+"h": "ðÆT-sə GʊD KWES-chən",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-3093446ec4.mp3"
+},
+{
+"id": "992a8761da",
+"t": "Give me a second",
+"d": "*Give* me a *second*",
+"v": "Cho tôi một giây",
+"h": "GIV mi-yə SE-kənd",
+"g": [
+"link:vv",
+"weak",
+"reduce"
+],
+"a": "j-992a8761da.mp3"
+},
+{
+"id": "3406176354",
+"t": "Could you repeat that, please?",
+"d": "Could you *repeat* that, | *please?*",
+"v": "Bạn nhắc lại giúp tôi được không?",
+"h": "kə-jə rɪ-PEEʔ ðÆT | PLEEZ",
+"g": [
+"weak",
+"stop:t",
+"assim"
+],
+"a": "j-3406176354.mp3"
+},
+{
+"id": "6b1b1860c4",
+"t": "Sorry, I didn't catch that.",
+"d": "*Sorry,* | I *didn't* *catch* *that.*",
+"v": "Xin lỗi, tôi chưa nghe rõ.",
+"h": "SAW-ri | aɪ DI-dənʔ KÆCH ðÆT",
+"g": [
+"stop:t"
+],
+"a": "j-6b1b1860c4.mp3"
+},
+{
+"id": "410218d031",
+"t": "I can't remember the word",
+"d": "I *can't* *remember* the *word*",
+"v": "Tôi không nhớ ra từ đó",
+"h": "aɪ KÆNʔ rɪ-MEM-bər ðə WERD",
+"g": [
+"weak",
+"stop:t"
+],
+"a": "j-410218d031.mp3"
+},
+{
+"id": "5859124ed1",
+"t": "I'm not really sure, but",
+"d": "I'm *not* *really* *sure,* | *but*",
+"v": "Tôi không chắc lắm, nhưng",
+"h": "aɪm NAAʔ REE-ə-li SHʊR | BʌT",
+"g": [
+"stop:t"
+],
+"a": "j-5859124ed1.mp3"
+},
+{
+"id": "8aa3a69b94",
+"t": "Sorry, let me start again",
+"d": "*Sorry,* | *let* me *start* *again*",
+"v": "Xin lỗi, để tôi nói lại",
+"h": "SAW-ri | LEʔ mi STAR-ɾə-GEN",
+"g": [
+"link:cv",
+"reduce",
+"flap:t"
+],
+"a": "j-8aa3a69b94.mp3"
+},
+{
+"id": "b0ce60102d",
+"t": "It depends on the situation",
+"d": "It *depends* on the *situation*",
+"v": "Còn tuỳ tình huống",
+"h": "ɪʔ dɪ-PEND-zan ðə sɪ-chu-AY-shən",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-b0ce60102d.mp3"
+},
+{
+"id": "254ff08603",
+"t": "The main reason is",
+"d": "The *main* *reason* *is*",
+"v": "Lý do chính là",
+"h": "ðə MAYN REE-zə-NIZ",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-254ff08603.mp3"
+},
+{
+"id": "8a4200051f",
+"t": "On the other hand",
+"d": "On the *other* *hand*",
+"v": "Mặt khác",
+"h": "an ði-Yʌ-ðər HÆND",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-8a4200051f.mp3"
+}
+],
+"own": [
+{
+"f": "The main reason is ___.",
+"v": "Nói vì sao bạn học tiếng Anh.",
+"e": "The main reason is my job."
+},
+{
+"f": "It depends on ___.",
+"v": "Trả lời: Do you like eating out?",
+"e": "It depends on the price."
+}
+]
+},
+{
+"id": "3-1",
+"b": 3,
+"n": 1,
+"title": "Giới thiệu bản thân",
+"s": [
+{
+"id": "a7ae9b56f2",
+"t": "I am from Hanoi, the capital of Vietnam.",
+"d": "I am from *Hanoi,* | the *capital* of *Vietnam.*",
+"v": "Tôi đến từ Hà Nội, thủ đô của Việt Nam.",
+"h": "aɪ-yəm frəm hæ-NOY | ðə KÆ-pə-ɾə-lə-vi-et-NAAM",
+"g": [
+"link:cv",
+"link:vv",
+"link:cc",
+"weak",
+"flap:t"
+],
+"a": "j-a7ae9b56f2.mp3"
+},
+{
+"id": "1c7124eeaf",
+"t": "I live in an apartment with my family.",
+"d": "I *live* in an *apartment* with my *family.*",
+"v": "Tôi sống trong căn hộ với gia đình.",
+"h": "aɪ LI-vɪ-nə-nə-PART-mənt wɪð maɪ FÆM-li",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-1c7124eeaf.mp3"
+},
+{
+"id": "5537e782fd",
+"t": "I work in a small technology company.",
+"d": "I *work* in a *small* *technology* *company.*",
+"v": "Tôi làm trong một công ty công nghệ nhỏ.",
+"h": "aɪ WER-kɪ-nə SMAAL tek-NAA-lə-ji KʌM-pə-ni",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-5537e782fd.mp3"
+},
+{
+"id": "a3c7c434d7",
+"t": "I grew up in a small town.",
+"d": "I *grew* *up* in a *small* *town.*",
+"v": "Tôi lớn lên ở một thị trấn nhỏ.",
+"h": "aɪ GREW ʌ-pɪ-nə SMAAL TOWN",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-a3c7c434d7.mp3"
+},
+{
+"id": "0289aea97c",
+"t": "We recently moved to a new city.",
+"d": "We *recently* *moved* to a *new* *city.*",
+"v": "Chúng tôi mới chuyển đến một thành phố mới.",
+"h": "wi REE-sənt-li MOOV tu-wə NOO SI-ɾi",
+"g": [
+"link:vv",
+"weak",
+"flap:t",
+"elision:td"
+],
+"a": "j-0289aea97c.mp3"
+},
+{
+"id": "48e43f1428",
+"t": "My brother works at a hospital.",
+"d": "My *brother* *works* at a *hospital.*",
+"v": "Anh trai tôi làm ở bệnh viện.",
+"h": "maɪ BRʌ-ðər WERK-sə-ɾə HAA-spɪ-ɾəl",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-48e43f1428.mp3"
+},
+{
+"id": "c1e98a7805",
+"t": "My parents live in Da Nang.",
+"d": "My *parents* *live* in *Da* *Nang.*",
+"v": "Bố mẹ tôi sống ở Đà Nẵng.",
+"h": "maɪ PE-rənts LI-vɪn dah NAHNG",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-c1e98a7805.mp3"
+},
+{
+"id": "24acb58df9",
+"t": "My father works for a big company.",
+"d": "My *father* *works* for a *big* *company.*",
+"v": "Bố tôi làm cho một công ty lớn.",
+"h": "maɪ FAA-ðər WERKS fə-rə BIG KʌM-pə-ni",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-24acb58df9.mp3"
+},
+{
+"id": "4aefd4350a",
+"t": "My friend lives near the park.",
+"d": "My *friend* *lives* *near* the *park.*",
+"v": "Bạn tôi sống gần công viên.",
+"h": "maɪ FREN LIVZ NIR ðə PARK",
+"g": [
+"weak",
+"elision:td"
+],
+"a": "j-4aefd4350a.mp3"
+},
+{
+"id": "84ed765586",
+"t": "We visit our grandma every Sunday.",
+"d": "We *visit* our *grandma* *every* *Sunday.*",
+"v": "Chủ nhật nào chúng tôi cũng thăm bà.",
+"h": "wi VI-zɪ-ɾar GRÆN-ma EV-ri SʌN-dey",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-84ed765586.mp3"
+}
+],
+"own": [
+{
+"f": "I grew up in ___.",
+"v": "Nói nơi bạn lớn lên.",
+"e": "I grew up in a small village."
+},
+{
+"f": "My parents live in ___.",
+"v": "Nói bố mẹ bạn sống ở đâu.",
+"e": "My parents live in Ba Vi."
+}
+]
+},
+{
+"id": "3-2",
+"b": 3,
+"n": 2,
+"title": "Nhà và khu phố",
+"s": [
+{
+"id": "d08db15f0e",
+"t": "We live in a small apartment.",
+"d": "We *live* in a *small* *apartment.*",
+"v": "Chúng tôi sống trong một căn hộ nhỏ.",
+"h": "wi LI-vɪ-nə SMAA-lə-PART-mənt",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-d08db15f0e.mp3"
+},
+{
+"id": "ad70dc9981",
+"t": "My favorite room is the living room.",
+"d": "My *favorite* *room* is the *living* *room.*",
+"v": "Phòng tôi thích nhất là phòng khách.",
+"h": "maɪ FAYV-rəʔ ROO-mɪz ðə LI-vɪŋ ROOM",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-ad70dc9981.mp3"
+},
+{
+"id": "2eea41ff14",
+"t": "There are many small shops near my house.",
+"d": "*There* are *many* *small* *shops* *near* my *house.*",
+"v": "Có nhiều cửa hàng nhỏ gần nhà tôi.",
+"h": "ðE-rər ME-ni SMAAL SHAAPS NIR maɪ HOWS",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-2eea41ff14.mp3"
+},
+{
+"id": "88a13629b0",
+"t": "We live on a quiet street.",
+"d": "We *live* on a *quiet* *street.*",
+"v": "Chúng tôi sống ở một con phố yên tĩnh.",
+"h": "wi LI-va-nə KWAɪ-əʔ STREET",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-88a13629b0.mp3"
+},
+{
+"id": "23e96f1f87",
+"t": "The center of town is busy.",
+"d": "The *center* of *town* is *busy.*",
+"v": "Trung tâm thị trấn rất đông đúc.",
+"h": "ðə SE-nə-rəv TOW-nɪz BI-zi",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-23e96f1f87.mp3"
+},
+{
+"id": "25c9c695b1",
+"t": "Our district has a new park.",
+"d": "Our *district* has a *new* *park.*",
+"v": "Quận tôi có công viên mới.",
+"h": "ar DI-strɪk hə-zə NOO PARK",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-25c9c695b1.mp3"
+},
+{
+"id": "3ef0ccc1b1",
+"t": "The train station is near here.",
+"d": "The *train* *station* is *near* *here.*",
+"v": "Ga tàu ở gần đây.",
+"h": "ðə TRAYN STAY-shə-nɪz NIR HIR",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-3ef0ccc1b1.mp3"
+},
+{
+"id": "16f509ae79",
+"t": "Compared with Hanoi, Hue is quiet.",
+"d": "*Compared* with *Hanoi,* | *Hue* is *quiet.*",
+"v": "So với Hà Nội, Huế yên tĩnh.",
+"h": "kəm-PERD wɪð hæ-NOY | HUE ɪz KWAɪ-ət",
+"g": [],
+"a": "j-16f509ae79.mp3"
+},
+{
+"id": "6953cb3df3",
+"t": "The people here are mostly friendly.",
+"d": "The *people* *here* are *mostly* *friendly.*",
+"v": "Người ở đây phần lớn thân thiện.",
+"h": "ðə PEE-pəl HI-rər MOHST-li FREND-li",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-6953cb3df3.mp3"
+},
+{
+"id": "b58da0f80b",
+"t": "A million people live in this city.",
+"d": "A *million* *people* *live* in *this* *city.*",
+"v": "Một triệu người sống ở thành phố này.",
+"h": "ə MIL-yən PEE-pəl LI-vɪn ðɪ-SI-ɾi",
+"g": [
+"link:cv",
+"link:cc",
+"weak",
+"flap:t"
+],
+"a": "j-b58da0f80b.mp3"
+}
+],
+"own": [
+{
+"f": "There are many ___ near my house.",
+"v": "Nói quanh nhà bạn có gì.",
+"e": "There are many coffee shops near my house."
+},
+{
+"f": "Compared with ___, ___ is ___.",
+"v": "So sánh hai nơi.",
+"e": "Compared with Hanoi, Ba Vi is quiet."
+}
+]
+},
+{
+"id": "3-3",
+"b": 3,
+"n": 3,
+"title": "Công việc",
+"s": [
+{
+"id": "1074bc2649",
+"t": "I walk to work and back every day.",
+"d": "I *walk* to *work* and *back* *every* *day.*",
+"v": "Tôi đi bộ đến chỗ làm và về mỗi ngày.",
+"h": "aɪ WAAK tə WER-kən BÆ-KEV-ri DAY",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-1074bc2649.mp3"
+},
+{
+"id": "955cbb2184",
+"t": "I usually eat lunch with my coworkers.",
+"d": "I *usually* *eat* *lunch* with my *coworkers.*",
+"v": "Tôi thường ăn trưa với đồng nghiệp.",
+"h": "aɪ YOO-zhə-li-YEEʔ LʌNCH wɪð maɪ KOH-wər-kərz",
+"g": [
+"link:vv",
+"weak",
+"stop:t"
+],
+"a": "j-955cbb2184.mp3"
+},
+{
+"id": "19841ec198",
+"t": "On Monday morning, I have a meeting.",
+"d": "On *Monday* *morning,* | I have a *meeting.*",
+"v": "Sáng thứ Hai, tôi có một cuộc họp.",
+"h": "an MʌN-dey MOR-nɪŋ | aɪ hə-və MEE-ɾɪŋ",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-19841ec198.mp3"
+},
+{
+"id": "197d6849ac",
+"t": "I have a job interview tomorrow.",
+"d": "I have a *job* *interview* *tomorrow.*",
+"v": "Mai tôi có buổi phỏng vấn xin việc.",
+"h": "aɪ hə-və JAA-BI-nər-vyu tə-MAW-ro",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-197d6849ac.mp3"
+},
+{
+"id": "dbf17c9e11",
+"t": "Work-life balance is important to me.",
+"d": "*Work-life* *balance* is *important* to me.",
+"v": "Cân bằng công việc và cuộc sống quan trọng với tôi.",
+"h": "WER-klaɪf BÆ-lən-sɪ-zɪm-POR-tən tə-mi",
+"g": [
+"link:cv",
+"link:cc",
+"weak"
+],
+"a": "j-dbf17c9e11.mp3"
+},
+{
+"id": "0c1e87e281",
+"t": "She works at a big company.",
+"d": "She *works* at a *big* *company.*",
+"v": "Cô ấy làm việc ở một công ty lớn.",
+"h": "shi WERK-sə-ɾə BIG KʌM-pə-ni",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-0c1e87e281.mp3"
+},
+{
+"id": "9dc52f82eb",
+"t": "The developer fixed a security problem.",
+"d": "The *developer* *fixed* a *security* *problem.*",
+"v": "Lập trình viên đã sửa một lỗi bảo mật.",
+"h": "ðə dɪ-VE-lə-pər FIKS-tə sə-KYʊ-rə-ɾi PRAA-bləm",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-9dc52f82eb.mp3"
+},
+{
+"id": "8cc773b538",
+"t": "We deploy the software on Friday.",
+"d": "We *deploy* the *software* on *Friday.*",
+"v": "Chúng tôi đưa phần mềm lên chạy vào thứ Sáu.",
+"h": "wi dɪ-PLOY ðə SAAF-twe-ran FRAɪ-dey",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-8cc773b538.mp3"
+},
+{
+"id": "0d7d685dad",
+"t": "I need an hour to finish it.",
+"d": "I *need* an *hour* to *finish* it.",
+"v": "Tôi cần một tiếng để làm xong việc đó.",
+"h": "aɪ NEE-də-NOWR tə FI-nɪ-shɪt",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-0d7d685dad.mp3"
+},
+{
+"id": "7a04ffda0d",
+"t": "The traffic is heavy, especially in the morning.",
+"d": "The *traffic* is *heavy,* | *especially* in the *morning.*",
+"v": "Giao thông đông, nhất là vào buổi sáng.",
+"h": "ðə TRÆ-fɪ-kɪz HE-vi | ɪ-SPESH-li-yɪn ðə MOR-nɪŋ",
+"g": [
+"link:cv",
+"link:vv",
+"weak"
+],
+"a": "j-7a04ffda0d.mp3"
+}
+],
+"own": [
+{
+"f": "I usually ___ with my coworkers.",
+"v": "Nói việc bạn hay làm cùng đồng nghiệp.",
+"e": "I usually have coffee with my coworkers."
+},
+{
+"f": "I need ___ to finish ___.",
+"v": "Nói bạn cần gì để làm xong việc.",
+"e": "I need two days to finish this task."
+}
+]
+},
+{
+"id": "3-4",
+"b": 3,
+"n": 4,
+"title": "Học tập, tiếng Anh",
+"s": [
+{
+"id": "a3b4c2a525",
+"t": "I try to practice English every day.",
+"d": "I *try* to *practice* *English* *every* *day.*",
+"v": "Tôi cố gắng luyện tiếng Anh mỗi ngày.",
+"h": "aɪ TRAɪ tə PRÆK-tɪ-SIŋ-glɪ-SHEV-ri DAY",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-a3b4c2a525.mp3"
+},
+{
+"id": "1045f34312",
+"t": "Listening is the hardest part for me.",
+"d": "*Listening* is the *hardest* *part* for me.",
+"v": "Nghe là phần khó nhất với tôi.",
+"h": "LI-snɪŋ-ɪz ðə HAR-dɪs PART fər-mi",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-1045f34312.mp3"
+},
+{
+"id": "55e082764e",
+"t": "I think speaking gets easier with practice.",
+"d": "I *think* *speaking* *gets* *easier* with *practice.*",
+"v": "Tôi nghĩ nói sẽ dễ hơn khi luyện nhiều.",
+"h": "aɪ θIŋK SPEE-kɪŋ GET-SEE-zi-ər wɪð PRÆK-tɪs",
+"g": [
+"link:cv"
+],
+"a": "j-55e082764e.mp3"
+},
+{
+"id": "0d8bff214f",
+"t": "It is important to learn English.",
+"d": "It is *important* to *learn* *English.*",
+"v": "Học tiếng Anh rất quan trọng.",
+"h": "ɪ-ɾɪ-zɪm-POR-tən-tə LER-NIŋ-glɪsh",
+"g": [
+"link:cv",
+"link:cc",
+"weak",
+"flap:t"
+],
+"a": "j-0d8bff214f.mp3"
+},
+{
+"id": "51de23b7e3",
+"t": "I have an English class at ten.",
+"d": "I have an *English* *class* at *ten.*",
+"v": "Tôi có một lớp tiếng Anh lúc mười giờ.",
+"h": "aɪ hə-və-NIŋ-glɪsh KLÆ-sə-TEN",
+"g": [
+"link:cv",
+"link:cc",
+"weak"
+],
+"a": "j-51de23b7e3.mp3"
+},
+{
+"id": "b233a48745",
+"t": "I am taking a cooking course.",
+"d": "I am *taking* a *cooking* *course.*",
+"v": "Tôi đang học một khoá nấu ăn.",
+"h": "aɪ-yəm TAY-kɪŋ-ə Kʊ-kɪŋ KORS",
+"g": [
+"link:cv",
+"link:vv",
+"weak"
+],
+"a": "j-b233a48745.mp3"
+},
+{
+"id": "f6d7926d4a",
+"t": "My professor gives a lot of homework.",
+"d": "My *professor* *gives* a *lot* of *homework.*",
+"v": "Giáo sư của tôi giao rất nhiều bài tập.",
+"h": "maɪ prə-FE-sər GIV-zə LAA-ɾə HOHM-wərk",
+"g": [
+"link:cv",
+"weak",
+"reduce",
+"flap:t"
+],
+"a": "j-f6d7926d4a.mp3"
+},
+{
+"id": "51ad58f1f0",
+"t": "I don't know the word in English",
+"d": "I *don't* *know* the *word* in *English*",
+"v": "Tôi không biết từ đó trong tiếng Anh",
+"h": "aɪ DOHNʔ NOH ðə WER-dɪ-NIŋ-glɪsh",
+"g": [
+"link:cv",
+"weak",
+"reduce"
+],
+"a": "j-51ad58f1f0.mp3"
+},
+{
+"id": "33764d76e1",
+"t": "She studies at a big university.",
+"d": "She *studies* at a *big* *university.*",
+"v": "Cô ấy học ở một trường đại học lớn.",
+"h": "shi STʌ-di-zə-ɾə BIG yu-nə-VER-sə-ɾi",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-33764d76e1.mp3"
+},
+{
+"id": "2e9a2775a5",
+"t": "I write in my diary every night.",
+"d": "I *write* in my *diary* *every* *night.*",
+"v": "Tối nào tôi cũng viết nhật ký.",
+"h": "aɪ RAɪ-ɾɪn maɪ DAɪ-ər-ri-YEV-ri NAɪT",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t"
+],
+"a": "j-2e9a2775a5.mp3"
+}
+],
+"own": [
+{
+"f": "___ is the hardest part for me.",
+"v": "Nói phần khó nhất khi học.",
+"e": "Speaking is the hardest part for me."
+},
+{
+"f": "I think ___ gets easier with practice.",
+"v": "Nói điều gì dễ dần khi luyện.",
+"e": "I think coding gets easier with practice."
+}
+]
+},
+{
+"id": "3-5",
+"b": 3,
+"n": 5,
+"title": "Thời gian rảnh",
+"s": [
+{
+"id": "f5d930cdc3",
+"t": "Reading is my favorite free-time activity.",
+"d": "*Reading* is my *favorite* *free-time* *activity.*",
+"v": "Đọc sách là hoạt động tôi thích nhất lúc rảnh.",
+"h": "REE-dɪŋ-ɪz maɪ FAYV-rəʔ fri-TAɪ-mæk-TI-və-ɾi",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-f5d930cdc3.mp3"
+},
+{
+"id": "c0f346f18a",
+"t": "I love to travel by train.",
+"d": "I *love* to *travel* by *train.*",
+"v": "Tôi thích đi du lịch bằng tàu.",
+"h": "aɪ LʌV tə TRÆ-vəl baɪ TRAYN",
+"g": [
+"weak"
+],
+"a": "j-c0f346f18a.mp3"
+},
+{
+"id": "ba3e69c51f",
+"t": "I listen to music on the bus.",
+"d": "I *listen* to *music* on the *bus.*",
+"v": "Tôi nghe nhạc trên xe buýt.",
+"h": "aɪ LI-sən tə MYOO-zɪ-kan ðə BʌS",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-ba3e69c51f.mp3"
+},
+{
+"id": "cbd569a579",
+"t": "They play football in the park.",
+"d": "They *play* *football* in the *park.*",
+"v": "Họ chơi bóng đá trong công viên.",
+"h": "ðey PLAY FʊT-ba-lɪn ðə PARK",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-cbd569a579.mp3"
+},
+{
+"id": "083cd1e9a1",
+"t": "I run in the park every morning.",
+"d": "I *run* in the *park* *every* *morning.*",
+"v": "Sáng nào tôi cũng chạy bộ trong công viên.",
+"h": "aɪ Rʌ-nɪn ðə PAR-KEV-ri MOR-nɪŋ",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-083cd1e9a1.mp3"
+},
+{
+"id": "ad87f8225e",
+"t": "Swimming is a lot of fun.",
+"d": "*Swimming* is a *lot* of *fun.*",
+"v": "Bơi rất vui.",
+"h": "SWI-mɪŋ-ɪ-zə LAA-ɾə FʌN",
+"g": [
+"link:cv",
+"weak",
+"reduce",
+"flap:t"
+],
+"a": "j-ad87f8225e.mp3"
+},
+{
+"id": "fbc2170f39",
+"t": "I am reading a long novel.",
+"d": "I am *reading* a *long* *novel.*",
+"v": "Tôi đang đọc một cuốn tiểu thuyết dài.",
+"h": "aɪ-yəm REE-dɪŋ-ə LAAŋ NAA-vəl",
+"g": [
+"link:cv",
+"link:vv",
+"weak"
+],
+"a": "j-fbc2170f39.mp3"
+},
+{
+"id": "0cfa3ad8f9",
+"t": "We watched a funny film last night.",
+"d": "We *watched* a *funny* *film* *last* *night.*",
+"v": "Tối qua chúng tôi xem một bộ phim hài.",
+"h": "wi WAACH-tə Fʌ-ni FILM LÆS NAɪT",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-0cfa3ad8f9.mp3"
+},
+{
+"id": "c37ad972ae",
+"t": "She has a talent for music.",
+"d": "She has a *talent* for *music.*",
+"v": "Cô ấy có năng khiếu âm nhạc.",
+"h": "shi hə-zə TÆ-lənt fər MYOO-zɪk",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-c37ad972ae.mp3"
+},
+{
+"id": "0096ea1ab0",
+"t": "After work, I usually exercise at the gym.",
+"d": "*After* *work,* | I *usually* *exercise* at the *gym.*",
+"v": "Sau giờ làm, tôi thường tập ở phòng gym.",
+"h": "ÆF-tər WERK | aɪ YOO-zhə-li-YEK-sər-saɪ zəʔ ðə JIM",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"stop:t"
+],
+"a": "j-0096ea1ab0.mp3"
+}
+],
+"own": [
+{
+"f": "After work, I usually ___.",
+"v": "Nói việc sau giờ làm.",
+"e": "After work, I usually take a shower."
+},
+{
+"f": "I am reading ___.",
+"v": "Nói thứ bạn đang đọc hoặc xem.",
+"e": "I am reading a book about history."
+}
+]
+},
+{
+"id": "3-6",
+"b": 3,
+"n": 6,
+"title": "Ăn uống, sức khoẻ",
+"s": [
+{
+"id": "112aa4a37e",
+"t": "I like spicy food, especially noodle soup.",
+"d": "I *like* *spicy* *food,* | *especially* *noodle* *soup.*",
+"v": "Tôi thích đồ cay, nhất là món bún phở.",
+"h": "aɪ LAɪK SPAɪ-si FOOD | ɪ-SPESH-li NOO-dəl SOOP",
+"g": [],
+"a": "j-112aa4a37e.mp3"
+},
+{
+"id": "e6e30f6086",
+"t": "I try to exercise three times a week.",
+"d": "I *try* to *exercise* *three* *times* a *week.*",
+"v": "Tôi cố tập thể dục ba lần một tuần.",
+"h": "aɪ TRAɪ tu-WEK-sər-saɪz θREE TAɪM-zə WEEK",
+"g": [
+"link:cv",
+"link:vv",
+"weak"
+],
+"a": "j-e6e30f6086.mp3"
+},
+{
+"id": "08257895d3",
+"t": "I usually go for a walk after dinner.",
+"d": "I *usually* *go* for a *walk* *after* *dinner.*",
+"v": "Tôi thường đi dạo sau bữa tối.",
+"h": "aɪ YOO-zhə-li GOH fə-rə WAA-KÆF-tər DI-nər",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-08257895d3.mp3"
+},
+{
+"id": "79ef84ed82",
+"t": "I need eight hours of sleep.",
+"d": "I *need* *eight* *hours* of *sleep.*",
+"v": "Tôi cần ngủ tám tiếng.",
+"h": "aɪ NEE-DAY-ɾOW-ər-zəv SLEEP",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-79ef84ed82.mp3"
+},
+{
+"id": "4884a2c108",
+"t": "Sleep is important for your health.",
+"d": "*Sleep* is *important* for your *health.*",
+"v": "Giấc ngủ quan trọng cho sức khoẻ của bạn.",
+"h": "SLEE-pɪ-zɪm-POR-tənt fər-yər HELθ",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-4884a2c108.mp3"
+},
+{
+"id": "5379460259",
+"t": "Exercise is good for your body.",
+"d": "*Exercise* is *good* for your *body.*",
+"v": "Tập thể dục tốt cho cơ thể.",
+"h": "EK-sər-saɪ-zɪz GʊD fər-yər BAA-di",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-5379460259.mp3"
+},
+{
+"id": "c3651e59fb",
+"t": "We had dinner at a restaurant.",
+"d": "We had *dinner* at a *restaurant.*",
+"v": "Chúng tôi ăn tối ở nhà hàng.",
+"h": "wi hə-DI-nə-rə-ɾə RE-strant",
+"g": [
+"link:cv",
+"link:cc",
+"weak",
+"flap:t"
+],
+"a": "j-c3651e59fb.mp3"
+},
+{
+"id": "9bd2ab6778",
+"t": "I had tea instead of coffee.",
+"d": "I had *tea* *instead* of *coffee.*",
+"v": "Tôi uống trà thay vì cà phê.",
+"h": "aɪ hə-TEE-yɪn-STE-dəv KAA-fi",
+"g": [
+"link:cv",
+"link:vv",
+"link:cc",
+"weak"
+],
+"a": "j-9bd2ab6778.mp3"
+},
+{
+"id": "83ec3cfe00",
+"t": "My father just has a cup of coffee.",
+"d": "My *father* *just* has a *cup* of *coffee.*",
+"v": "Bố tôi chỉ uống một tách cà phê.",
+"h": "maɪ FAA-ðər JʌS hə-zə Kʌ-pə KAA-fi",
+"g": [
+"link:cv",
+"weak",
+"reduce",
+"elision:td"
+],
+"a": "j-83ec3cfe00.mp3"
+},
+{
+"id": "9b08df1683",
+"t": "Walking helps me relax after a long day.",
+"d": "*Walking* *helps* me *relax* *after* a *long* *day.*",
+"v": "Đi bộ giúp tôi thư giãn sau một ngày dài.",
+"h": "WAA-kɪŋ HELPS mi rɪ-LÆK-SÆF-tə-rə LAAŋ DAY",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-9b08df1683.mp3"
+}
+],
+"own": [
+{
+"f": "I like ___, especially ___.",
+"v": "Nói món bạn thích.",
+"e": "I like noodles, especially pho."
+},
+{
+"f": "___ helps me relax.",
+"v": "Nói điều giúp bạn thư giãn.",
+"e": "Music helps me relax."
+}
+]
+},
+{
+"id": "3-7",
+"b": 3,
+"n": 7,
+"title": "Thời tiết, du lịch",
+"s": [
+{
+"id": "30c9ef010a",
+"t": "Summer here is very hot and wet.",
+"d": "*Summer* *here* is *very* *hot* and *wet.*",
+"v": "Mùa hè ở đây rất nóng và ẩm.",
+"h": "Sʌ-mər HI-rɪz VE-ri HAA-ɾən WET",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-30c9ef010a.mp3"
+},
+{
+"id": "8376ffa33f",
+"t": "I prefer the beach to the mountains.",
+"d": "I *prefer* the *beach* to the *mountains.*",
+"v": "Tôi thích biển hơn núi.",
+"h": "aɪ prɪ-FER ðə BEECH tə ðə MOWN-tənz",
+"g": [
+"weak"
+],
+"a": "j-8376ffa33f.mp3"
+},
+{
+"id": "ff1fd0278a",
+"t": "We go to the beach every summer.",
+"d": "We *go* to the *beach* *every* *summer.*",
+"v": "Hè nào chúng tôi cũng đi biển.",
+"h": "wi GOH tə ðə BEE-CHEV-ri Sʌ-mər",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-ff1fd0278a.mp3"
+},
+{
+"id": "c25f7ee598",
+"t": "We took a trip to the mountains.",
+"d": "We *took* a *trip* to the *mountains.*",
+"v": "Chúng tôi đi chơi ở vùng núi.",
+"h": "wi Tʊ-kə TRIP tə ðə MOWN-tənz",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-c25f7ee598.mp3"
+},
+{
+"id": "01e425eed6",
+"t": "It was a warm and sunny day.",
+"d": "It was a *warm* and *sunny* *day.*",
+"v": "Hôm đó trời ấm và nắng.",
+"h": "ɪʔ wə-zə WOR-mən Sʌ-ni DAY",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-01e425eed6.mp3"
+},
+{
+"id": "77f2eb17c1",
+"t": "He wants to travel around the world.",
+"d": "He *wants* to *travel* *around* the *world.*",
+"v": "Anh ấy muốn đi vòng quanh thế giới.",
+"h": "hi WAANTS tə TRÆ-və-lə-ROWN ðə WERLD",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-77f2eb17c1.mp3"
+},
+{
+"id": "1b048c8c75",
+"t": "We visited a museum in Hue.",
+"d": "We *visited* a *museum* in *Hue.*",
+"v": "Chúng tôi thăm một bảo tàng ở Huế.",
+"h": "wi VI-zə-ɾɪ-də myu-ZEE-ə-mɪn HUE",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-1b048c8c75.mp3"
+},
+{
+"id": "ba53c1077a",
+"t": "We stayed at a small hotel.",
+"d": "We *stayed* at a *small* *hotel.*",
+"v": "Chúng tôi ở một khách sạn nhỏ.",
+"h": "wi STAY-də-ɾə SMAAL ho-TEL",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-ba53c1077a.mp3"
+},
+{
+"id": "47941c658c",
+"t": "I want an opportunity to travel.",
+"d": "I *want* an *opportunity* to *travel.*",
+"v": "Tôi muốn có cơ hội đi du lịch.",
+"h": "aɪ WAAN-tə-na-pər-TOO-nə-ɾi tə TRÆ-vəl",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-47941c658c.mp3"
+},
+{
+"id": "a9bf8b5625",
+"t": "I feel tired after the trip.",
+"d": "I *feel* *tired* *after* the *trip.*",
+"v": "Tôi thấy mệt sau chuyến đi.",
+"h": "aɪ FEEL TAɪR-DÆF-tər ðə TRIP",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-a9bf8b5625.mp3"
+}
+],
+"own": [
+{
+"f": "I prefer ___ to ___.",
+"v": "So sánh hai nơi đi chơi.",
+"e": "I prefer the mountains to the beach."
+},
+{
+"f": "We stayed at ___.",
+"v": "Kể nơi bạn từng ở khi đi chơi.",
+"e": "We stayed at a friend's house."
+}
+]
+},
+{
+"id": "3-8",
+"b": 3,
+"n": 8,
+"title": "Kể chuyện đã qua, giữ đuôi -ed",
+"s": [
+{
+"id": "3f823d332f",
+"t": "I walked to the bus stop.",
+"d": "I *walked* to the *bus* *stop.*",
+"v": "Tôi đã đi bộ đến trạm xe buýt.",
+"h": "aɪ WAAK tə ðə BʌS STAAP",
+"g": [
+"weak",
+"elision:td"
+],
+"a": "j-3f823d332f.mp3"
+},
+{
+"id": "5848d2600c",
+"t": "She walked home and cooked dinner.",
+"d": "She *walked* *home* and *cooked* *dinner.*",
+"v": "Cô ấy đi bộ về nhà và nấu bữa tối.",
+"h": "shi WAAK HOH-mən KʊK DI-nər",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-5848d2600c.mp3"
+},
+{
+"id": "783bdf1671",
+"t": "He wanted to save some money.",
+"d": "He *wanted* to *save* *some* *money.*",
+"v": "Anh ấy muốn tiết kiệm một ít tiền.",
+"h": "hi WAA-nɪ-tə SAYV sə-Mʌ-ni",
+"g": [
+"link:cc",
+"weak",
+"flap:t"
+],
+"a": "j-783bdf1671.mp3"
+},
+{
+"id": "99f8be3b00",
+"t": "I completely forgot about the test.",
+"d": "I *completely* *forgot* *about* the *test.*",
+"v": "Tôi quên hẳn bài kiểm tra.",
+"h": "aɪ kəm-PLEET-li fər-GAA-ɾə-BOWʔ ðə TEST",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-99f8be3b00.mp3"
+},
+{
+"id": "02d2d7e018",
+"t": "I felt inspired by her story.",
+"d": "I *felt* *inspired* by her *story.*",
+"v": "Tôi thấy có động lực từ câu chuyện của cô ấy.",
+"h": "aɪ FEL-tɪn-SPAɪRD baɪ-yər STAW-ri",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"elision:h"
+],
+"a": "j-02d2d7e018.mp3"
+},
+{
+"id": "6f687c0c24",
+"t": "I picked up the bags and left.",
+"d": "I *picked* *up* the *bags* and *left.*",
+"v": "Tôi nhấc mấy cái túi lên rồi rời đi.",
+"h": "aɪ PIK-TʌP ðə BÆG-zən LEFT",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-6f687c0c24.mp3"
+},
+{
+"id": "13c56a22cb",
+"t": "It was nice to meet you today.",
+"d": "It was *nice* to *meet* you *today.*",
+"v": "Hôm nay rất vui được gặp bạn.",
+"h": "ɪʔ wəz NAɪS tə MEE-chə tə-DAY",
+"g": [
+"weak",
+"stop:t",
+"assim"
+],
+"a": "j-13c56a22cb.mp3"
+},
+{
+"id": "3dcd6ba8b9",
+"t": "He started his own business last year.",
+"d": "He *started* his *own* *business* *last* *year.*",
+"v": "Anh ấy mở công ty riêng năm ngoái.",
+"h": "hi STAR-ɾɪ-dɪ-ZOHN BIZ-nəs LÆS-CHIR",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"elision:h",
+"assim"
+],
+"a": "j-3dcd6ba8b9.mp3"
+},
+{
+"id": "19ec745b70",
+"t": "We bought a new car last week.",
+"d": "We *bought* a *new* *car* *last* *week.*",
+"v": "Tuần trước chúng tôi mua xe mới.",
+"h": "wi BAA-ɾə NOO KAR LÆS WEEK",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"elision:td"
+],
+"a": "j-19ec745b70.mp3"
+},
+{
+"id": "4cad31cd73",
+"t": "We watched a good movie last night.",
+"d": "We *watched* a *good* *movie* *last* *night.*",
+"v": "Tối qua chúng tôi đã xem một bộ phim hay.",
+"h": "wi WAACH-tə GʊD MOO-vi LÆS NAɪT",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-4cad31cd73.mp3"
+}
+],
+"own": [
+{
+"f": "I completely forgot about ___.",
+"v": "Kể một thứ bạn từng quên.",
+"e": "I completely forgot about the meeting."
+},
+{
+"f": "Last week, I ___.",
+"v": "Kể một việc tuần trước.",
+"e": "Last week, I visited my sister."
+}
+]
+},
+{
+"id": "3-9",
+"b": 3,
+"n": 9,
+"title": "Ý kiến và lý do",
+"s": [
+{
+"id": "7f11c96f29",
+"t": "In my opinion, the movie is great.",
+"d": "In my *opinion,* | the *movie* is *great.*",
+"v": "Theo tôi, bộ phim rất hay.",
+"h": "ɪn maɪ-yə-PI-nyən | ðə MOO-vi-yɪz GRAYT",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-7f11c96f29.mp3"
+},
+{
+"id": "dc9edd0ed5",
+"t": "I have no doubt about it.",
+"d": "I have *no* *doubt* *about* it.",
+"v": "Tôi không nghi ngờ gì về điều đó.",
+"h": "aɪ həv NOH DOW-ɾə-BOW-ɾɪt",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-dc9edd0ed5.mp3"
+},
+{
+"id": "6cf907250b",
+"t": "It makes sense to leave early.",
+"d": "It *makes* *sense* to *leave* *early.*",
+"v": "Đi sớm là hợp lý.",
+"h": "ɪʔ MAYKS SENS tə LEE-VER-li",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-6cf907250b.mp3"
+},
+{
+"id": "a0973a4899",
+"t": "It takes a lot of effort.",
+"d": "It *takes* a *lot* of *effort.*",
+"v": "Việc đó tốn nhiều công sức.",
+"h": "ɪ-TAYK-sə LAA-ɾə-VE-fərt",
+"g": [
+"link:cv",
+"link:cc",
+"weak",
+"reduce",
+"flap:t"
+],
+"a": "j-a0973a4899.mp3"
+},
+{
+"id": "9ff82346b2",
+"t": "This phone is better than that one.",
+"d": "*This* *phone* is *better* than that *one.*",
+"v": "Cái điện thoại này tốt hơn cái kia.",
+"h": "ðɪs FOH-nɪz BE-ɾər ðən ðəʔ WʌN",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-9ff82346b2.mp3"
+},
+{
+"id": "018648b425",
+"t": "It was cheaper than the other one.",
+"d": "It was *cheaper* than the *other* *one.*",
+"v": "Cái đó rẻ hơn cái kia.",
+"h": "ɪʔ wəz CHEE-pər ðən ði-Yʌ-ðər WʌN",
+"g": [
+"link:vv",
+"weak",
+"stop:t"
+],
+"a": "j-018648b425.mp3"
+},
+{
+"id": "9a6c484db9",
+"t": "I have a good feeling about this.",
+"d": "I have a *good* *feeling* *about* *this.*",
+"v": "Tôi có cảm giác tốt về việc này.",
+"h": "aɪ hə-və GʊD FEE-lɪŋ-ə-BOWʔ ðIS",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-9a6c484db9.mp3"
+},
+{
+"id": "a49eea771a",
+"t": "That is exactly what I need.",
+"d": "That is *exactly* *what* I *need.*",
+"v": "Đó đúng là thứ tôi cần.",
+"h": "ðÆ-ɾɪ-zɪg-ZÆKT-li Wʌ-ɾaɪ NEED",
+"g": [
+"link:cv",
+"flap:t"
+],
+"a": "j-a49eea771a.mp3"
+},
+{
+"id": "f4ff099110",
+"t": "Buying a car costs a lot.",
+"d": "*Buying* a *car* *costs* a *lot.*",
+"v": "Mua ô tô tốn nhiều tiền.",
+"h": "BAɪ-ɪŋ-ə KAR KAAST-sə LAAT",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-f4ff099110.mp3"
+},
+{
+"id": "4a767fa7e3",
+"t": "I'm late because of the traffic.",
+"d": "I'm *late* because of the *traffic.*",
+"v": "Tôi đến muộn vì kẹt xe.",
+"h": "aɪm LAYʔ bɪ-kə-zəv ðə TRÆ-fɪk",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-4a767fa7e3.mp3"
+}
+],
+"own": [
+{
+"f": "It makes sense to ___.",
+"v": "Nêu một lời khuyên.",
+"e": "It makes sense to save money."
+},
+{
+"f": "___ is better than ___.",
+"v": "So sánh và nêu ý kiến.",
+"e": "Tea is better than coffee."
+}
+]
+},
+{
+"id": "3-10",
+"b": 3,
+"n": 10,
+"title": "Công nghệ, bạn bè",
+"s": [
+{
+"id": "e60c82ebab",
+"t": "I use my phone to read the news.",
+"d": "I *use* my *phone* to *read* the *news.*",
+"v": "Tôi dùng điện thoại để đọc tin tức.",
+"h": "aɪ YOOZ maɪ FOHN tə REED ðə NOOZ",
+"g": [
+"weak"
+],
+"a": "j-e60c82ebab.mp3"
+},
+{
+"id": "f9976fbf5d",
+"t": "We usually have coffee and talk for hours.",
+"d": "We *usually* have *coffee* and *talk* for *hours.*",
+"v": "Chúng tôi thường uống cà phê và nói chuyện hàng giờ.",
+"h": "wi YOO-zhə-li həv KAA-fi-yən TAAK fə-ROW-ərz",
+"g": [
+"link:cv",
+"link:vv",
+"weak"
+],
+"a": "j-f9976fbf5d.mp3"
+},
+{
+"id": "3fe5bcb8f0",
+"t": "On weekends, I spend time with my family.",
+"d": "On *weekends,* | I *spend* *time* with my *family.*",
+"v": "Cuối tuần tôi dành thời gian cho gia đình.",
+"h": "an WEE-kendz | aɪ SPEN TAɪM wɪð maɪ FÆM-li",
+"g": [
+"weak",
+"elision:td"
+],
+"a": "j-3fe5bcb8f0.mp3"
+},
+{
+"id": "d0d7fd8dbc",
+"t": "I miss my friends from school.",
+"d": "I *miss* my *friends* from *school.*",
+"v": "Tôi nhớ bạn bè hồi đi học.",
+"h": "aɪ MIS maɪ FRENDZ frəm SKOOL",
+"g": [
+"weak"
+],
+"a": "j-d0d7fd8dbc.mp3"
+},
+{
+"id": "6c9f8ddbcb",
+"t": "We talk on the phone every night.",
+"d": "We *talk* on the *phone* *every* *night.*",
+"v": "Tối nào chúng tôi cũng nói chuyện điện thoại.",
+"h": "wi TAA-kan ðə FOH-NEV-ri NAɪT",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-6c9f8ddbcb.mp3"
+},
+{
+"id": "629cac5982",
+"t": "I search online for cheap flights.",
+"d": "I *search* *online* for *cheap* *flights.*",
+"v": "Tôi tìm vé máy bay rẻ trên mạng.",
+"h": "aɪ SER-CHAAN-laɪn fər CHEEP FLAɪTS",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-629cac5982.mp3"
+},
+{
+"id": "6de39ee3ec",
+"t": "I had trouble with my phone.",
+"d": "I had *trouble* with my *phone.*",
+"v": "Điện thoại của tôi gặp trục trặc.",
+"h": "aɪ hə-TRʌ-bəl wɪð maɪ FOHN",
+"g": [
+"link:cc",
+"weak"
+],
+"a": "j-6de39ee3ec.mp3"
+},
+{
+"id": "8516b23b7c",
+"t": "I met a friend at the park.",
+"d": "I *met* a *friend* at the *park.*",
+"v": "Tôi gặp một người bạn ở công viên.",
+"h": "aɪ ME-ɾə FREN-dəʔ ðə PARK",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-8516b23b7c.mp3"
+},
+{
+"id": "189622e2d2",
+"t": "I save a little money every month.",
+"d": "I *save* a *little* *money* *every* *month.*",
+"v": "Tháng nào tôi cũng để dành một ít tiền.",
+"h": "aɪ SAY-və LI-ɾəl Mʌ-ni-YEV-ri MʌNθ",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t"
+],
+"a": "j-189622e2d2.mp3"
+},
+{
+"id": "e063e90d62",
+"t": "I want to buy a new phone.",
+"d": "I *want* to *buy* a *new* *phone.*",
+"v": "Tôi muốn mua điện thoại mới.",
+"h": "aɪ WAANʔ tə BAɪ-yə NOO FOHN",
+"g": [
+"link:vv",
+"weak",
+"reduce"
+],
+"a": "j-e063e90d62.mp3"
+}
+],
+"own": [
+{
+"f": "I use my phone to ___.",
+"v": "Nói bạn dùng điện thoại làm gì.",
+"e": "I use my phone to learn English."
+},
+{
+"f": "On weekends, I spend time ___.",
+"v": "Nói cuối tuần của bạn.",
+"e": "On weekends, I spend time reading."
+}
+]
+},
+{
+"id": "4-1",
+"b": 4,
+"n": 1,
+"title": "Nêu lý do: because, so",
+"s": [
+{
+"id": "f70ea15741",
+"t": "I go to work by motorbike because it is fast.",
+"d": "I *go* to *work* by *motorbike* | because it is *fast.*",
+"v": "Tôi đi làm bằng xe máy vì nhanh.",
+"h": "aɪ GOH tə WERK baɪ MOH-ɾər-baɪk | bɪ-kə-zɪ-ɾɪz FÆST",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-f70ea15741.mp3"
+},
+{
+"id": "dd1bf8ac0d",
+"t": "I like traveling because I can meet new people.",
+"d": "I *like* *traveling* | because I can *meet* *new* *people.*",
+"v": "Tôi thích du lịch vì được gặp người mới.",
+"h": "aɪ LAɪK TRÆV-lɪŋ bɪ-kə-zaɪ kən MEEʔ NOO PEE-pəl",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-dd1bf8ac0d.mp3"
+},
+{
+"id": "e3646e0382",
+"t": "I prefer to work alone because it is quiet.",
+"d": "I *prefer* to *work* *alone* | because it is *quiet.*",
+"v": "Tôi thích làm một mình vì yên tĩnh.",
+"h": "aɪ prɪ-FER tə WER-kə-LOHN | bɪ-kə-zɪ-ɾɪz KWAɪ-ət",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-e3646e0382.mp3"
+},
+{
+"id": "1877af7ff3",
+"t": "My favorite season is autumn because it is cool.",
+"d": "My *favorite* *season* is *autumn* | because it is *cool.*",
+"v": "Mùa tôi thích nhất là mùa thu vì mát.",
+"h": "maɪ FAYV-rəʔ SEE-zə-nɪ-ZAA-ɾəm | bɪ-kə-zɪ-ɾɪz KOOL",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-1877af7ff3.mp3"
+},
+{
+"id": "07918561e0",
+"t": "I like my job because I can learn new things.",
+"d": "I *like* my *job* | because I can *learn* *new* *things.*",
+"v": "Tôi thích công việc vì có thể học điều mới.",
+"h": "aɪ LAɪK maɪ JAAB | bɪ-kə-zaɪ kən LERN NOO θIŋZ",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-07918561e0.mp3"
+},
+{
+"id": "584b38c624",
+"t": "I am learning English because I want to work abroad.",
+"d": "I am *learning* *English* | because I *want* to *work* *abroad.*",
+"v": "Tôi học tiếng Anh vì muốn làm việc ở nước ngoài.",
+"h": "aɪ-yəm LER-nɪŋ-Iŋ-glɪsh | bɪ-kə-zaɪ WAANʔ tə WER-kə-BRAAD",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"reduce"
+],
+"a": "j-584b38c624.mp3"
+},
+{
+"id": "9b593fcdf1",
+"t": "We left early because the road was closed and the traffic was bad.",
+"d": "We *left* *early* | because the *road* was *closed* | and the *traffic* was *bad.*",
+"v": "Chúng tôi đi sớm vì đường bị đóng và giao thông rất tệ.",
+"h": "wi LEF-TER-li bɪ-kəz ðə ROHD wəz KLOHZ-dən ðə TRÆ-fɪk wəz BÆD",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-9b593fcdf1.mp3"
+},
+{
+"id": "bda8e28bb2",
+"t": "I didn't sleep well, so I feel kind of out of it.",
+"d": "I *didn't* *sleep* *well,* | so I *feel* *kind* of *out* of it.",
+"v": "Tôi ngủ không ngon nên thấy hơi đơ người.",
+"h": "aɪ DI-dənʔ SLEEP WEL | so-waɪ FEEL KAɪN-də-VOW-ɾə-vɪt",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"reduce",
+"flap:t",
+"stop:t"
+],
+"a": "j-bda8e28bb2.mp3"
+},
+{
+"id": "54b8edac6b",
+"t": "I'm kind of tired today, so I might head home early.",
+"d": "I'm *kind* of *tired* *today,* | so I might *head* *home* *early.*",
+"v": "Hôm nay tôi hơi mệt nên chắc sẽ về nhà sớm.",
+"h": "aɪm KAɪN-də TAɪR tə-DAY | so-waɪ MAɪʔ HED HOH-MER-li",
+"g": [
+"link:cv",
+"link:vv",
+"link:cc",
+"weak",
+"reduce",
+"stop:t"
+],
+"a": "j-54b8edac6b.mp3"
+},
+{
+"id": "5e906f2594",
+"t": "I enjoy this part of my job because I learn from other people.",
+"d": "I *enjoy* *this* *part* of my *job* | because I *learn* from *other* *people.*",
+"v": "Tôi thích phần này trong công việc vì được học từ người khác.",
+"h": "aɪ-yɪn-JOY ðɪs PAR-ɾəv maɪ JAAB | bɪ-kə-zaɪ LERN frə-Mʌ-ðər PEE-pəl",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t"
+],
+"a": "j-5e906f2594.mp3"
+}
+],
+"own": [
+{
+"f": "I like ___ because ___.",
+"v": "Nói thứ bạn thích và vì sao.",
+"e": "I like autumn because the sky is clear."
+},
+{
+"f": "___, so ___.",
+"v": "Nói một việc và kết quả.",
+"e": "I was tired, so I went to bed early."
+}
+]
+},
+{
+"id": "4-2",
+"b": 4,
+"n": 2,
+"title": "Đối lập: but",
+"s": [
+{
+"id": "a9a54ddfc3",
+"t": "My hometown is busy, but the food is great.",
+"d": "My *hometown* is *busy,* | but the *food* is *great.*",
+"v": "Quê tôi đông đúc nhưng đồ ăn rất ngon.",
+"h": "maɪ HOHM-tow-nɪz BI-zi | bəʔ ðə FOO-dɪz GRAYT",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-a9a54ddfc3.mp3"
+},
+{
+"id": "7f10d66a6e",
+"t": "My job is interesting, but it can be stressful.",
+"d": "My *job* is *interesting,* | but it can be *stressful.*",
+"v": "Công việc của tôi thú vị nhưng có thể căng thẳng.",
+"h": "maɪ JAA-bɪ-ZIN-trə-stɪŋ | bə-ɾɪʔ kən bi STRE-sfəl",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-7f10d66a6e.mp3"
+},
+{
+"id": "58aa4782e8",
+"t": "The bus is cheap, but it is often late.",
+"d": "The *bus* is *cheap,* | but it is *often* *late.*",
+"v": "Xe buýt rẻ nhưng hay đến muộn.",
+"h": "ðə Bʌ-sɪz CHEEP | bə-ɾɪ-ɾɪ-ZAA-fən LAYT",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-58aa4782e8.mp3"
+},
+{
+"id": "2985460cf1",
+"t": "I like fish and chips, but not every day.",
+"d": "I *like* *fish* and *chips,* | but *not* *every* *day.*",
+"v": "Tôi thích cá và khoai tây chiên, nhưng không phải ngày nào.",
+"h": "aɪ LAɪK FI-shən CHIPS | bəʔ NAA-ɾEV-ri DAY",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-2985460cf1.mp3"
+},
+{
+"id": "4c9df513c7",
+"t": "I do not read much, but I enjoy short stories.",
+"d": "I do *not* *read* *much,* | but I *enjoy* *short* *stories.*",
+"v": "Tôi ít đọc nhưng thích truyện ngắn.",
+"h": "aɪ də NAAʔ REED MʌCH | bə-ɾaɪ-yɪn-JOY SHORT STAW-riz",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-4c9df513c7.mp3"
+},
+{
+"id": "4cd733dce6",
+"t": "This phone is cheaper than mine, but it is not better.",
+"d": "*This* *phone* is *cheaper* than *mine,* | but it is *not* *better.*",
+"v": "Chiếc điện thoại này rẻ hơn của tôi nhưng không tốt hơn.",
+"h": "ðɪs FOH-nɪz CHEE-pər ðən MAɪN | bə-ɾɪ-ɾɪz NAAʔ BE-ɾər",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-4cd733dce6.mp3"
+},
+{
+"id": "112e7a7e1a",
+"t": "I can't come today, but I can meet you on Friday.",
+"d": "I *can't* *come* *today,* | but I can *meet* you on *Friday.*",
+"v": "Hôm nay tôi không đến được, nhưng tôi gặp bạn được vào thứ Sáu.",
+"h": "aɪ KÆNʔ KʌM tə-DAY | bə-ɾaɪ kən MEE-chə an FRAɪ-dey",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t",
+"assim"
+],
+"a": "j-112e7a7e1a.mp3"
+},
+{
+"id": "6b8ea42cc5",
+"t": "I do not cook very often, but I would like to learn.",
+"d": "I do *not* *cook* *very* *often,* | but I would *like* to *learn.*",
+"v": "Tôi ít nấu ăn nhưng muốn học.",
+"h": "aɪ də NAAʔ KʊK VE-ri-YAA-fən | bə-ɾaɪ wəd LAɪK tə LERN",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-6b8ea42cc5.mp3"
+},
+{
+"id": "aa97b5d5bd",
+"t": "I will call you after the meeting, but I may be late.",
+"d": "I will *call* you *after* the *meeting,* | but I may be *late.*",
+"v": "Tôi sẽ gọi bạn sau cuộc họp, nhưng có thể tôi sẽ trễ.",
+"h": "aɪ wəl KAAL yə ÆF-tər ðə MEE-ɾɪŋ | bə-ɾaɪ MAY bi LAYT",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-aa97b5d5bd.mp3"
+},
+{
+"id": "cae901f15e",
+"t": "I would have called you, but my phone ran out of battery.",
+"d": "I would have *called* you, | but my *phone* *ran* *out* of *battery.*",
+"v": "Lẽ ra tôi đã gọi bạn, nhưng điện thoại tôi hết pin.",
+"h": "aɪ Wʊ-ɾəv KAAL-jə | bəʔ maɪ FOHN RÆ-NOW-ɾə BÆ-ɾər-i",
+"g": [
+"link:cv",
+"weak",
+"reduce",
+"flap:t",
+"stop:t",
+"elision:h",
+"assim"
+],
+"a": "j-cae901f15e.mp3"
+}
+],
+"own": [
+{
+"f": "My job is ___, but ___.",
+"v": "Nói điểm tốt và điểm chưa tốt của công việc.",
+"e": "My job is hard, but I learn a lot."
+},
+{
+"f": "I do not ___ much, but ___.",
+"v": "Nói việc bạn ít làm.",
+"e": "I do not travel much, but I love the sea."
+}
+]
+},
+{
+"id": "4-3",
+"b": 4,
+"n": 3,
+"title": "Khi và nếu: when, if",
+"s": [
+{
+"id": "5aa13a92d2",
+"t": "When I was a child, I lived by the sea.",
+"d": "When I was a *child,* | I *lived* by the *sea.*",
+"v": "Hồi nhỏ, tôi sống gần biển.",
+"h": "WE-naɪ wə-zə CHAɪLD | aɪ LIV baɪ ðə SEE",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-5aa13a92d2.mp3"
+},
+{
+"id": "6c0f877e4a",
+"t": "I used to play football when I was a kid.",
+"d": "I *used* to *play* *football* | when I was a *kid.*",
+"v": "Hồi nhỏ tôi từng chơi bóng đá.",
+"h": "aɪ YOO-stə PLAY FʊT-bal | WE-naɪ wə-zə KID",
+"g": [
+"link:cv",
+"link:cc",
+"weak",
+"reduce"
+],
+"a": "j-6c0f877e4a.mp3"
+},
+{
+"id": "265f2189e6",
+"t": "Can you turn it off when you leave the room?",
+"d": "Can you *turn* it *off* | when you *leave* the *room?*",
+"v": "Bạn tắt nó đi khi ra khỏi phòng được không?",
+"h": "kən yə TER-nɪ-ɾAAF | WEN yə LEEV ðə ROOM",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-265f2189e6.mp3"
+},
+{
+"id": "e300c74fde",
+"t": "Just give me a call when you get home.",
+"d": "*Just* *give* me a *call* | when you *get* *home.*",
+"v": "Về đến nhà thì gọi cho tôi nhé.",
+"h": "JʌS GIV mi-yə KAAL | WEN yə GEʔ HOHM",
+"g": [
+"link:vv",
+"weak",
+"reduce",
+"stop:t",
+"elision:td"
+],
+"a": "j-e300c74fde.mp3"
+},
+{
+"id": "839cd0c7fb",
+"t": "If you have time tomorrow, we can meet at the coffee shop.",
+"d": "If you have *time* *tomorrow,* | we can *meet* at the *coffee* *shop.*",
+"v": "Nếu ngày mai bạn rảnh, chúng ta có thể gặp ở quán cà phê.",
+"h": "əf-yə həv TAɪM tə-MAW-ro | wi kən MEE-ɾəʔ ðə KAA-fi SHAAP",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-839cd0c7fb.mp3"
+},
+{
+"id": "10d870cfe3",
+"t": "If you do not have time on Friday, we can talk on Monday.",
+"d": "If you do *not* have *time* on *Friday,* | we can *talk* on *Monday.*",
+"v": "Nếu thứ Sáu bạn không rảnh, chúng ta có thể nói chuyện vào thứ Hai.",
+"h": "əf-yə də NAAʔ həv TAɪ-man FRAɪ-dey | wi kən TAA-kan MʌN-dey",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-10d870cfe3.mp3"
+},
+{
+"id": "3c914696b2",
+"t": "Let me know if you need any help with it.",
+"d": "*Let* me *know* | if you *need* *any* *help* with it.",
+"v": "Cho tôi biết nếu bạn cần giúp gì nhé.",
+"h": "LEʔ mi NO-wəf-yə NEE-DE-ni HELP wɪ-ðɪt",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"reduce"
+],
+"a": "j-3c914696b2.mp3"
+},
+{
+"id": "540898d6fc",
+"t": "If you keep on practicing, it gets much easier.",
+"d": "If you *keep* on *practicing,* | it *gets* *much* *easier.*",
+"v": "Nếu bạn cứ luyện đều, nó sẽ dễ hơn nhiều.",
+"h": "əf-yə KEE-pan PRÆK-tɪ-sɪŋ | ɪʔ GETS Mʌ-CHEE-zi-ər",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-540898d6fc.mp3"
+},
+{
+"id": "ead46ee654",
+"t": "Once you practice, you'll get the hang of it.",
+"d": "*Once* you *practice,* | you'll *get* the *hang* of it.",
+"v": "Luyện rồi bạn sẽ quen tay.",
+"h": "WʌN-shə PRÆK-tɪs | yəl GEʔ ðə HÆŋ-ə-vɪt",
+"g": [
+"link:cv",
+"weak",
+"stop:t",
+"assim"
+],
+"a": "j-ead46ee654.mp3"
+},
+{
+"id": "6e8f6f4ab9",
+"t": "When a problem is hard, we talk about it over a cup of coffee.",
+"d": "When a *problem* is *hard,* | we *talk* *about* it *over* a *cup* of *coffee.*",
+"v": "Khi có vấn đề khó, chúng tôi bàn về nó bên tách cà phê.",
+"h": "WE-nə PRAA-blə-mɪz HARD | wi TAA-kə-BOW-ɾɪ-ɾOH-və rə Kʌ-pə KAA-fi",
+"g": [
+"link:cv",
+"weak",
+"reduce",
+"flap:t"
+],
+"a": "j-6e8f6f4ab9.mp3"
+}
+],
+"own": [
+{
+"f": "When I was a child, I ___.",
+"v": "Kể hồi nhỏ.",
+"e": "When I was a child, I flew kites."
+},
+{
+"f": "If I have time, I ___.",
+"v": "Nói bạn sẽ làm gì nếu rảnh.",
+"e": "If I have time, I read a book."
+}
+]
+},
+{
+"id": "4-4",
+"b": 4,
+"n": 4,
+"title": "Kể chuyện đã qua",
+"s": [
+{
+"id": "34fa3580b7",
+"t": "Last year, I went to Da Nang with my friends.",
+"d": "*Last* *year,* | I *went* to *Da* *Nang* with my *friends.*",
+"v": "Năm ngoái tôi đi Đà Nẵng với bạn bè.",
+"h": "LÆS-CHIR | aɪ WEN-tə dah NAHNG wɪð maɪ FRENDZ",
+"g": [
+"link:cc",
+"weak",
+"assim"
+],
+"a": "j-34fa3580b7.mp3"
+},
+{
+"id": "8630ddc2bf",
+"t": "I didn't have time to eat breakfast this morning.",
+"d": "I *didn't* have *time* | to *eat* *breakfast* *this* *morning.*",
+"v": "Sáng nay tôi không có thời gian ăn sáng.",
+"h": "aɪ DI-dənʔ həv TAɪM tu-WEEʔ BREK-fəs ðɪs MOR-nɪŋ",
+"g": [
+"link:vv",
+"weak",
+"stop:t",
+"elision:td"
+],
+"a": "j-8630ddc2bf.mp3"
+},
+{
+"id": "f875931216",
+"t": "I bought a bag of rice at the market.",
+"d": "I *bought* a *bag* of *rice* | at the *market.*",
+"v": "Tôi mua một túi gạo ở chợ.",
+"h": "aɪ BAA-ɾə BÆ-gəv RAɪ-səʔ ðə MAR-kɪt",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-f875931216.mp3"
+},
+{
+"id": "d764328135",
+"t": "She worked hard and did really well in math.",
+"d": "She *worked* *hard* | and did *really* *well* in *math.*",
+"v": "Cô ấy học chăm và rất giỏi toán.",
+"h": "shi WERK HAR-dən dɪd REE-ə-li WE-lɪn MÆθ",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-d764328135.mp3"
+},
+{
+"id": "30f6b2da5a",
+"t": "He spent all of his savings on that trip.",
+"d": "He *spent* *all* of his *savings* | on that *trip.*",
+"v": "Anh ấy tiêu hết tiền tiết kiệm cho chuyến đi đó.",
+"h": "hi SPEN-TAA-lə-vɪz SAY-vɪŋ-zan ðÆ TRIP",
+"g": [
+"link:cv",
+"link:cc",
+"weak",
+"elision:h"
+],
+"a": "j-30f6b2da5a.mp3"
+},
+{
+"id": "67042c2f03",
+"t": "It took me a week to get over that flu.",
+"d": "It *took* me a *week* | to *get* *over* that *flu.*",
+"v": "Tôi mất một tuần mới khỏi trận cúm đó.",
+"h": "ɪ-TʊK-mi-yə WEEK tə GE-ɾOH-vər ðəʔ FLOO",
+"g": [
+"link:cv",
+"link:vv",
+"link:cc",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-67042c2f03.mp3"
+},
+{
+"id": "1e4803cf0d",
+"t": "We had to wait for an hour at the airport.",
+"d": "We had to *wait* for an *hour* | at the *airport.*",
+"v": "Chúng tôi phải đợi một tiếng ở sân bay.",
+"h": "wi hə-tə WAYʔ fə-rə-NOW-rəʔ ði-YER-pawrt",
+"g": [
+"link:cv",
+"link:vv",
+"link:cc",
+"weak",
+"stop:t"
+],
+"a": "j-1e4803cf0d.mp3"
+},
+{
+"id": "7a5eb716e7",
+"t": "There wasn't much to do, so we just sat and talked.",
+"d": "*There* *wasn't* *much* to do, | so we *just* *sat* and *talked.*",
+"v": "Không có gì nhiều để làm nên chúng tôi chỉ ngồi nói chuyện.",
+"h": "ðER WAA-zənʔ MʌCH tə DOO | so-wi JʌS SÆ-ɾən TAAKT",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t",
+"stop:t",
+"elision:td"
+],
+"a": "j-7a5eb716e7.mp3"
+},
+{
+"id": "f2c5b18ecb",
+"t": "We got out of the car and walked the rest of the way.",
+"d": "We *got* *out* of the *car* | and *walked* the *rest* of the *way.*",
+"v": "Chúng tôi ra khỏi xe và đi bộ đoạn đường còn lại.",
+"h": "wi GAA-ɾOW-ɾə ðə KAA-rən WAAK ðə RES-təv ðə WAY",
+"g": [
+"link:cv",
+"weak",
+"reduce",
+"flap:t",
+"elision:td"
+],
+"a": "j-f2c5b18ecb.mp3"
+},
+{
+"id": "f2938cd810",
+"t": "We ran out of milk, so I went to the shop to get some.",
+"d": "We *ran* *out* of *milk,* | so I *went* to the *shop* to *get* *some.*",
+"v": "Hết sữa nên tôi ra cửa hàng mua một ít.",
+"h": "wi RÆ-NOW-ɾə MILK | so-waɪ WEN-tə ðə SHAAP tə GEʔ SʌM",
+"g": [
+"link:cv",
+"link:vv",
+"link:cc",
+"weak",
+"reduce",
+"flap:t",
+"stop:t"
+],
+"a": "j-f2938cd810.mp3"
+}
+],
+"own": [
+{
+"f": "Last year, I ___.",
+"v": "Kể một việc năm ngoái.",
+"e": "Last year, I started a new job."
+},
+{
+"f": "It took me ___ to ___.",
+"v": "Nói bạn mất bao lâu để làm gì.",
+"e": "It took me a month to learn to swim."
+}
+]
+},
+{
+"id": "4-5",
+"b": 4,
+"n": 5,
+"title": "Thói quen, thời gian rảnh",
+"s": [
+{
+"id": "0eeaa7ce8e",
+"t": "Every morning, I take the bus to the office.",
+"d": "*Every* *morning,* | I *take* the *bus* to the *office.*",
+"v": "Mỗi sáng tôi đi xe buýt đến văn phòng.",
+"h": "EV-ri MOR-nɪŋ | aɪ TAYK ðə BʌS tə ði-YAA-fɪs",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-0eeaa7ce8e.mp3"
+},
+{
+"id": "6578f809c3",
+"t": "In my free time, I like to watch movies.",
+"d": "In my *free* *time,* | I *like* to *watch* *movies.*",
+"v": "Lúc rảnh tôi thích xem phim.",
+"h": "ɪn maɪ FREE TAɪM | aɪ LAɪK tə WAACH MOO-viz",
+"g": [
+"weak"
+],
+"a": "j-6578f809c3.mp3"
+},
+{
+"id": "adb79f54e3",
+"t": "I meet my close friends about once a month.",
+"d": "I *meet* my *close* *friends* | *about* *once* a *month.*",
+"v": "Tôi gặp bạn thân khoảng mỗi tháng một lần.",
+"h": "aɪ MEEʔ maɪ KLOHZ FREND-zə-BOWʔ WʌN-sə MʌNθ",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-adb79f54e3.mp3"
+},
+{
+"id": "99db7e5aa8",
+"t": "I usually listen to music on my way to work.",
+"d": "I *usually* *listen* to *music* | on my *way* to *work.*",
+"v": "Tôi thường nghe nhạc trên đường đi làm.",
+"h": "aɪ YOO-zhə-li LI-sən tə MYOO-zɪ-kan maɪ WAY tə WERK",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-99db7e5aa8.mp3"
+},
+{
+"id": "87a4d9273d",
+"t": "After work, I usually go home and cook a simple dinner.",
+"d": "*After* *work,* | I *usually* *go* *home* | and *cook* a *simple* *dinner.*",
+"v": "Sau giờ làm tôi thường về nhà và nấu một bữa tối đơn giản.",
+"h": "ÆF-tər WERK | aɪ YOO-zhə-li GOH HOH-mən Kʊ-kə SIM-pəl DI-nər",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-87a4d9273d.mp3"
+},
+{
+"id": "c085cf06ae",
+"t": "Then I study English for about two hours at my desk.",
+"d": "*Then* I *study* *English* | for *about* *two* *hours* | at my *desk.*",
+"v": "Rồi tôi học tiếng Anh khoảng hai giờ ở bàn.",
+"h": "ðE-naɪ STʌ-di-YIŋ-glɪsh fə-rə-BOW TOO-WOW-ər-zəʔ maɪ DESK",
+"g": [
+"link:cv",
+"link:vv",
+"link:cc",
+"weak",
+"stop:t"
+],
+"a": "j-c085cf06ae.mp3"
+},
+{
+"id": "a8dd2af86f",
+"t": "I usually go to bed around eleven and get up at six.",
+"d": "I *usually* *go* to *bed* *around* *eleven* | and *get* *up* at *six.*",
+"v": "Tôi thường đi ngủ khoảng mười một giờ và dậy lúc sáu giờ.",
+"h": "aɪ YOO-zhə-li GOH tə BE-də-ROWN-dɪ-LE-və nən GE-ɾʌ-pəʔ SIKS",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-a8dd2af86f.mp3"
+},
+{
+"id": "c170cdd3dd",
+"t": "On Sunday morning, I usually visit the market and buy fruit.",
+"d": "On *Sunday* *morning,* | I *usually* *visit* the *market* | and *buy* *fruit.*",
+"v": "Sáng Chủ nhật, tôi thường đến chợ và mua trái cây.",
+"h": "an SʌN-dey MOR-nɪŋ | aɪ YOO-zhə-li VI-zɪʔ ðə MAR-kɪ-ɾən BAɪ FROOT",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-c170cdd3dd.mp3"
+},
+{
+"id": "c19668055c",
+"t": "In my free time, I like to read and walk by the river.",
+"d": "In my *free* *time,* | I *like* to *read* | and *walk* by the *river.*",
+"v": "Lúc rảnh tôi thích đọc sách và đi dạo bên sông.",
+"h": "ɪn maɪ FREE TAɪM | aɪ LAɪK tə REE-dən WAAK baɪ ðə RI-vər",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-c19668055c.mp3"
+},
+{
+"id": "bb51e213a0",
+"t": "I usually start work at nine in the morning.",
+"d": "I *usually* *start* *work* | at *nine* in the *morning.*",
+"v": "Tôi thường bắt đầu làm việc lúc chín giờ sáng.",
+"h": "aɪ YOO-zhə-li START WER-kəʔ NAɪ-nɪn ðə MOR-nɪŋ",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-bb51e213a0.mp3"
+}
+],
+"own": [
+{
+"f": "In my free time, I like to ___ and ___.",
+"v": "Nói 2 việc lúc rảnh.",
+"e": "In my free time, I like to read and sleep."
+},
+{
+"f": "I usually ___ on my way to work.",
+"v": "Nói việc bạn làm trên đường đi làm.",
+"e": "I usually think in English on my way to work."
+}
+]
+},
+{
+"id": "4-6",
+"b": 4,
+"n": 6,
+"title": "Công việc và tương lai",
+"s": [
+{
+"id": "83eb8f3ee1",
+"t": "I work as a software engineer in a small company.",
+"d": "I *work* as a *software* *engineer* | in a *small* *company.*",
+"v": "Tôi làm kỹ sư phần mềm ở một công ty nhỏ.",
+"h": "aɪ WER-kə-zə SAAF-twe-ren-jɪ-NI-rɪ nə SMAAL KʌM-pə-ni",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-83eb8f3ee1.mp3"
+},
+{
+"id": "f0ae1ea59f",
+"t": "My job is to build and test web applications.",
+"d": "My *job* is to *build* | and *test* *web* *applications.*",
+"v": "Công việc của tôi là xây dựng và kiểm thử các ứng dụng web.",
+"h": "maɪ JAA-bɪz tə BIL-dən TES WE-bæ-plə-KAY-shənz",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-f0ae1ea59f.mp3"
+},
+{
+"id": "423fdac081",
+"t": "Our team has eight people, and we often work together on new ideas.",
+"d": "Our *team* has *eight* *people,* | and we *often* *work* *together* | on *new* *ideas.*",
+"v": "Nhóm tôi có tám người và chúng tôi thường cùng làm các ý tưởng mới.",
+"h": "ar TEEM hə-ZAYʔ PEE-pəl | ən wi-YAA-fən WERK tə-GE-ðə-ra-NOO-waɪ-DEE-əz",
+"g": [
+"link:cv",
+"link:vv",
+"link:cc",
+"weak",
+"stop:t"
+],
+"a": "j-423fdac081.mp3"
+},
+{
+"id": "9fe8dbb41d",
+"t": "I hope to improve my English and work abroad one day.",
+"d": "I *hope* to *improve* my *English* | and *work* *abroad* *one* *day.*",
+"v": "Tôi hy vọng cải thiện tiếng Anh và đi làm ở nước ngoài một ngày nào đó.",
+"h": "aɪ HOHP tu-wɪm-PROOV maɪ-YIŋ-glɪ-shən WER-kə-BRAAD WʌN DAY",
+"g": [
+"link:cv",
+"link:vv",
+"weak"
+],
+"a": "j-9fe8dbb41d.mp3"
+},
+{
+"id": "e9e762c8aa",
+"t": "I hope my English will be much better next year.",
+"d": "I *hope* my *English* | will be *much* *better* *next* *year.*",
+"v": "Tôi hy vọng năm sau tiếng Anh của mình tốt hơn nhiều.",
+"h": "aɪ HOHP maɪ-YIŋ-glɪsh wəl bi MʌCH BE-ɾər NEKS-CHIR",
+"g": [
+"link:vv",
+"weak",
+"flap:t",
+"assim"
+],
+"a": "j-e9e762c8aa.mp3"
+},
+{
+"id": "c9c314d990",
+"t": "In the future, I would like to live abroad.",
+"d": "In the *future,* | I would *like* to *live* *abroad.*",
+"v": "Trong tương lai tôi muốn sống ở nước ngoài.",
+"h": "ɪn ðə FYOO-chər | aɪ wəd LAɪK tə LI-və-BRAAD",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-c9c314d990.mp3"
+},
+{
+"id": "d1bd4334ff",
+"t": "Next year, I would like to take the test and study abroad.",
+"d": "*Next* *year,* | I would *like* to *take* the *test* | and *study* *abroad.*",
+"v": "Năm sau tôi muốn thi và đi du học.",
+"h": "NEKS-CHIR | aɪ wəd LAɪK tə TAYK ðə TES-tən STʌ-di-yə-BRAAD",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"assim"
+],
+"a": "j-d1bd4334ff.mp3"
+},
+{
+"id": "3946f6550a",
+"t": "I think I spend too much time on my phone.",
+"d": "I *think* I *spend* *too* *much* *time* | on my *phone.*",
+"v": "Tôi nghĩ mình dùng điện thoại quá nhiều.",
+"h": "aɪ θIŋ-kaɪ SPEN TOO MʌCH TAɪ-man maɪ FOHN",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-3946f6550a.mp3"
+},
+{
+"id": "805394bdab",
+"t": "I do not have much free time these days.",
+"d": "I do *not* have *much* *free* *time* | *these* *days.*",
+"v": "Dạo này tôi không có nhiều thời gian rảnh.",
+"h": "aɪ də NAAʔ həv MʌCH FREE TAɪM ðEEZ DAYZ",
+"g": [
+"weak",
+"stop:t"
+],
+"a": "j-805394bdab.mp3"
+},
+{
+"id": "4c46ff456a",
+"t": "We have to submit the final invoice before five o'clock.",
+"d": "We have to *submit* the *final* *invoice* | *before* *five* *o'clock.*",
+"v": "Chúng ta phải nộp hóa đơn cuối cùng trước năm giờ.",
+"h": "wi HÆF-tə səb-MIʔ ðə FAɪ-nə-LIN-voys bɪ-FOR FAɪ-və-KLAAK",
+"g": [
+"link:cv",
+"weak",
+"reduce",
+"stop:t"
+],
+"a": "j-4c46ff456a.mp3"
+}
+],
+"own": [
+{
+"f": "My job is to ___ and ___.",
+"v": "Tả việc của bạn.",
+"e": "My job is to write code and fix bugs."
+},
+{
+"f": "In the future, I would like to ___.",
+"v": "Nói ước mơ.",
+"e": "In the future, I would like to work in Japan."
+}
+]
+},
+{
+"id": "4-7",
+"b": 4,
+"n": 7,
+"title": "Quê hương, con người",
+"s": [
+{
+"id": "d23db2352c",
+"t": "The thing I like most about my hometown is the food.",
+"d": "The *thing* I *like* *most* *about* my *hometown* | is the *food.*",
+"v": "Điều tôi thích nhất ở quê mình là đồ ăn.",
+"h": "ðə θIŋ-aɪ LAɪK MOHS-tə-BOWʔ maɪ HOHM-tow-nɪz ðə FOOD",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-d23db2352c.mp3"
+},
+{
+"id": "b24aca846d",
+"t": "I have lived here for most of my life.",
+"d": "I have *lived* *here* | for *most* of my *life.*",
+"v": "Tôi đã sống ở đây gần cả đời.",
+"h": "aɪ həv LIV HIR fər MOHS-təv maɪ LAɪF",
+"g": [
+"link:cv",
+"weak",
+"elision:td"
+],
+"a": "j-b24aca846d.mp3"
+},
+{
+"id": "b46df56197",
+"t": "The weather here is usually hot and humid for most of the year.",
+"d": "The *weather* *here* is *usually* *hot* and *humid* | for *most* of the *year.*",
+"v": "Thời tiết ở đây thường nóng ẩm gần như quanh năm.",
+"h": "ðə WE-ðər HI-rɪz YOO-zhə-li HAA-ɾən HYOO-mɪd fər MOHS-təv ðə YIR",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-b46df56197.mp3"
+},
+{
+"id": "82225a4fa0",
+"t": "He's the kind of person who always helps other people out.",
+"d": "He's the *kind* of *person* | who *always* *helps* *other* *people* *out.*",
+"v": "Anh ấy là kiểu người luôn giúp đỡ người khác.",
+"h": "hiz ðə KAɪN-də PER-sən HOO-WAAL-weyz HELP-Sʌ-ðər PEE-pə-LOWT",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"reduce"
+],
+"a": "j-82225a4fa0.mp3"
+},
+{
+"id": "56b8be9b22",
+"t": "My brother takes really good care of his bike.",
+"d": "My *brother* *takes* *really* *good* *care* | of his *bike.*",
+"v": "Anh trai tôi chăm sóc chiếc xe đạp của anh ấy rất kỹ.",
+"h": "maɪ BRʌ-ðər TAYKS REE-ə-li GʊD KE-rə-vɪz BAɪK",
+"g": [
+"link:cv",
+"weak",
+"elision:h"
+],
+"a": "j-56b8be9b22.mp3"
+},
+{
+"id": "5a0062245f",
+"t": "My mother cooks most of the meals at home.",
+"d": "My *mother* *cooks* | *most* of the *meals* at *home.*",
+"v": "Mẹ tôi nấu phần lớn các bữa ăn ở nhà.",
+"h": "maɪ Mʌ-ðər KʊKS MOHS-təv ðə MEEL-zəʔ HOHM",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-5a0062245f.mp3"
+},
+{
+"id": "4d308061de",
+"t": "She still takes care of her younger sister after school.",
+"d": "She *still* *takes* *care* of her *younger* *sister* | *after* *school.*",
+"v": "Cô ấy vẫn chăm sóc em gái sau giờ học.",
+"h": "shi STIL TAYKS KE-rə-vər Yʌŋ-gər SI-stə-RÆF-tər SKOOL",
+"g": [
+"link:cv",
+"weak",
+"elision:h"
+],
+"a": "j-4d308061de.mp3"
+},
+{
+"id": "2025ee8651",
+"t": "I've never been to a country like that before.",
+"d": "I've *never* been to a *country* | *like* that *before.*",
+"v": "Tôi chưa từng đến một đất nước như thế.",
+"h": "aɪv NE-vər bən tu-wə KʌN-tri LAɪK ðÆʔ bɪ-FOR",
+"g": [
+"link:vv",
+"weak",
+"stop:t"
+],
+"a": "j-2025ee8651.mp3"
+},
+{
+"id": "b3aa59bdda",
+"t": "My brother works at a small school near the station.",
+"d": "My *brother* *works* at a *small* *school* | *near* the *station.*",
+"v": "Anh trai tôi làm ở một trường nhỏ gần nhà ga.",
+"h": "maɪ BRʌ-ðər WERK-sə-ɾə SMAAL SKOOL NIR ðə STAY-shən",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-b3aa59bdda.mp3"
+},
+{
+"id": "fa0cb82144",
+"t": "It is a long way from here to the park.",
+"d": "It is a *long* *way* | from *here* to the *park.*",
+"v": "Từ đây đến công viên còn xa lắm.",
+"h": "ɪ-ɾɪ-zə LAAŋ WAY frəm HIR tə ðə PARK",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-fa0cb82144.mp3"
+}
+],
+"own": [
+{
+"f": "The thing I like most about ___ is ___.",
+"v": "Nói về quê hoặc công việc.",
+"e": "The thing I like most about my hometown is the fresh air."
+},
+{
+"f": "He's the kind of person who ___.",
+"v": "Tả một người bạn biết.",
+"e": "She's the kind of person who never gives up."
+}
+]
+},
+{
+"id": "4-8",
+"b": 4,
+"n": 8,
+"title": "Ý kiến dài, chuyển ý, tự sửa",
+"s": [
+{
+"id": "1fa07a9e9a",
+"t": "The app works well; having said that, it's pricey.",
+"d": "The *app* *works* *well;* | *having* *said* that, | it's *pricey.*",
+"v": "App chạy tốt, nhưng nói vậy chứ cũng hơi đắt.",
+"h": "ði-YÆP WERKS WEL | HÆ-vɪŋ SED ðÆT | ɪts PRAɪ-si",
+"g": [
+"link:vv",
+"weak"
+],
+"a": "j-1fa07a9e9a.mp3"
+},
+{
+"id": "532e10033e",
+"t": "On the other hand, solar panels still cost a lot upfront.",
+"d": "On the *other* *hand,* | *solar* *panels* *still* *cost* a *lot* *upfront.*",
+"v": "Mặt khác, tấm pin mặt trời vẫn tốn chi phí lắp đặt ban đầu khá cao.",
+"h": "an ði-Yʌ-ðər HÆND | SOH-lər PÆ-nəlz STIL KAAS-tə LAA-ɾʌp-FRʌNT",
+"g": [
+"link:cv",
+"link:vv",
+"weak",
+"flap:t"
+],
+"a": "j-532e10033e.mp3"
+},
+{
+"id": "e5ee298d7a",
+"t": "In terms of speed, the new rail line beats driving easily.",
+"d": "In *terms* of *speed,* | the *new* *rail* *line* *beats* *driving* *easily.*",
+"v": "Xét về tốc độ, tuyến đường sắt mới bỏ xa việc lái xe.",
+"h": "ɪn TERM-zəv SPEED | ðə NOO RAYL LAɪN BEETS DRAɪ-vɪŋ-EE-zə-li",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-e5ee298d7a.mp3"
+},
+{
+"id": "55e075f278",
+"t": "It's easy to get carried away when shopping online.",
+"d": "It's *easy* to *get* *carried* *away* | when *shopping* *online.*",
+"v": "Mua sắm trên mạng rất dễ bị quá đà.",
+"h": "ɪt-SEE-zi tə GEʔ KE-ri-də-WAY WEN SHAA-pɪŋ-AAN-laɪn",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-55e075f278.mp3"
+},
+{
+"id": "3ba03fe523",
+"t": "Poor sleep can have an impact on your focus.",
+"d": "*Poor* *sleep* can have an *impact* | on your *focus.*",
+"v": "Ngủ kém có thể ảnh hưởng đến sự tập trung.",
+"h": "PʊR SLEEP kən hə-və-NIM-pæk-tan-yər FOH-kəs",
+"g": [
+"link:cv",
+"weak"
+],
+"a": "j-3ba03fe523.mp3"
+},
+{
+"id": "53d4d29c0a",
+"t": "I have a feeling this traffic won't clear soon.",
+"d": "I have a *feeling* | *this* *traffic* *won't* *clear* *soon.*",
+"v": "Tôi có cảm giác còn lâu mới hết tắc đường.",
+"h": "aɪ hə-və FEE-lɪŋ ðɪs TRÆ-fɪk WOHNʔ KLIR SOON",
+"g": [
+"link:cv",
+"weak",
+"stop:t"
+],
+"a": "j-53d4d29c0a.mp3"
+},
+{
+"id": "f4cedcce36",
+"t": "I don't think I'll have enough time to finish it today.",
+"d": "I *don't* *think* | I'll have *enough* *time* to *finish* it *today.*",
+"v": "Tôi không nghĩ là hôm nay tôi đủ thời gian làm xong.",
+"h": "aɪ DOHNʔ θIŋ-kaɪl hə-və-NʌF TAɪM tə FI-nɪ-shɪ-tə-DAY",
+"g": [
+"link:cv",
+"link:cc",
+"weak",
+"stop:t"
+],
+"a": "j-f4cedcce36.mp3"
+},
+{
+"id": "11a669e129",
+"t": "I think the meeting is on WEDNESDAY, not Thursday.",
+"d": "I *think* the *meeting* is on *WEDNESDAY,* | *not* *Thursday.*",
+"v": "Tôi nghĩ cuộc họp là thứ Tư, không phải thứ Năm.",
+"h": "aɪ θIŋK ðə MEE-ɾɪŋ-ɪ-zan WENZ-dey | NAAʔ θERZ-dey",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t"
+],
+"a": "j-11a669e129.mp3"
+},
+{
+"id": "9668b617e7",
+"t": "It costs forty, wait a second, fifty dollars total.",
+"d": "It *costs* *forty,* | *wait* a *second,* | *fifty* *dollars* *total.*",
+"v": "Hết bốn mươi, à khoan, năm mươi đô tất cả.",
+"h": "ɪʔ KAAS FOR-ɾi | WAY-ɾə SE-kənd | FIF-ti DAA-lərz TOH-ɾəl",
+"g": [
+"link:cv",
+"weak",
+"flap:t",
+"stop:t",
+"elision:td"
+],
+"a": "j-9668b617e7.mp3"
+},
+{
+"id": "9fc09d32ff",
+"t": "Listening is still hard for me, but I can hear more words each week.",
+"d": "*Listening* is *still* *hard* for me, | but I can *hear* *more* *words* *each* *week.*",
+"v": "Nghe vẫn khó với tôi nhưng mỗi tuần tôi nghe được nhiều từ hơn.",
+"h": "LI-snɪŋ-ɪz STIL HARD fər-mi | bə-ɾaɪ kən HIR MOR WERD-ZEECH WEEK",
+"g": [
+"link:cv",
+"weak",
+"flap:t"
+],
+"a": "j-9fc09d32ff.mp3"
+}
+],
+"own": [
+{
+"f": "___; having said that, ___.",
+"v": "Khen một thứ rồi nêu điểm trừ.",
+"e": "The city is fun; having said that, it's noisy."
+},
+{
+"f": "It's easy to get carried away when ___.",
+"v": "Nói lúc bạn hay quá đà.",
+"e": "It's easy to get carried away when I build apps."
+}
+]
+}
+]
